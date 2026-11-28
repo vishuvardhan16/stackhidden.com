@@ -20,9 +20,11 @@ class PaletteTest(BrowserTestCase):
         labels = self.page.locator("#paletteList li span").all_text_contents()
         # Still 17 after Nov 26, 2026: "Go to 2026, as a trace" left with
         # the section, and "Go to Speaking" joined, the one header section
-        # the palette had no command for.
+        # the palette had no command for. It reads "Go to Conference Talks"
+        # since the section was renamed on Nov 28, 2026.
         self.assertEqual(17, len(labels))
-        self.assertIn("Go to Speaking", labels)
+        self.assertIn("Go to Conference Talks", labels)
+        self.assertNotIn("Go to Speaking", labels)
         self.assertNotIn("Go to 2026, as a trace", labels)
         self.assertIn("Go to Query this page", labels)
         self.assertIn("Go to About", labels)

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 import unittest
+from datetime import datetime
 from pathlib import Path
 
 
@@ -223,6 +224,21 @@ class FinishingTouchesTest(unittest.TestCase):
                 if section != "about":
                     self.assertIn(section, on_404)
                 self.assertIn(section, in_palette)
+
+    def test_conference_talks_newest_first_under_their_new_name(self) -> None:
+        # Nov 28, 2026, at the owner's request: "Speaking" became
+        # "Conference Talks", "Talks" in the header and on the 404 page.
+        # The id stays #speaking so links already shared keep working.
+        section = re.search(r'<section id="speaking">(.*?)</section>', self.index, flags=re.DOTALL).group(1)
+        self.assertIn("<h2>Conference Talks</h2>", section)
+        self.assertIn('<a href="#speaking">Talks</a>', self.index)
+        self.assertIn('<a href="/#speaking">Talks</a>', self.not_found)
+        self.assertNotRegex(self.index + self.not_found, r">Speaking<")
+        months = "January|February|March|April|May|June|July|August|September|October|November|December"
+        dates = [datetime.strptime(m, "%B %d, %Y") for m in re.findall(
+            rf'class="meta pub-date">[^<]*?((?:{months}) \d{{1,2}}, \d{{4}})', section)]
+        self.assertEqual(2, len(dates))
+        self.assertEqual(sorted(dates, reverse=True), dates)
 
     def test_404_colours_match_the_site_theme(self) -> None:
         for selector in (':root,:root[data-theme="dark"]', ':root[data-theme="light"]'):

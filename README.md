@@ -21,7 +21,7 @@ The site is a hand-built static page: plain HTML, CSS, and JavaScript. No framew
 | Engineering Work | Four case files from his Amazon record: insight ingestion orchestration, the Insights API, custom brands (ICM) in the Insights Store, and the Mosaic and Kaleidoscope agents. Each opens in place and answers to a `#case=` deep link. |
 | Lineage, drawn out | An interactive SVG lineage graph that draws itself along the data flow on first view. Hover, tap, or keyboard-focus a stage to trace its upstream and downstream edges. Send a clean or a bad record through it and watch the quality gate route the bad one to Flagged anomalies, with a pipeline log. Labelled on the page as an illustrative diagram. |
 | Writing / Featured In | Published Writing is a 5-second carousel of seven pieces, newest first, each under a publisher masthead with the publisher's logo, with the site's build log as a card below it. Featured In is a 5-second carousel of 46 expert quotes, newest first. Each slide leads with the same masthead, the date, and the article's headline, linked to the live article; the quote itself opens from "Read my quote". Both carousels have a pause button, then their position as a counter and a thin meter, then two arrow buttons. |
-| Speaking / Contact | Two cards under the same masthead: the Marketplace Risk New York 2026 talk, and the paper accepted at NICE-TEAS ASIA 2026. Contact by email (Gmail) or LinkedIn. |
+| Conference Talks / Contact | Two cards under the same masthead, newest first: the paper accepted at NICE-TEAS ASIA 2026, presented digitally, and the Marketplace Risk New York 2026 talk. The section was named Speaking until Nov 28, 2026; its id is still `#speaking`, and the header link reads "Talks". Contact by email (Gmail) or LinkedIn. |
 | Query this page | A SQL console over seven tables built from the page's own HTML at load. Trace jumps from a result row to its source on the page; `#q=` links run a query on arrival. |
 
 ### Files
@@ -93,7 +93,7 @@ flowchart TD
     Scope --> Lineage["Lineage, drawn out: interactive SVG graph"]
     Lineage --> Writing["Published Writing: article carousel, mastheads"]
     Writing --> Featured["Featured In: quote carousel, 5s, mastheads"]
-    Featured --> Speaking["Speaking: talk cards, mastheads"]
+    Featured --> Speaking["Conference Talks: talk cards, mastheads"]
     Speaking --> Query["Query this page: SQL over the page itself"]
     Query --> Contact["Contact: email + LinkedIn"]
 ```
@@ -322,6 +322,8 @@ Extra pre-push checks for this change: at 320px, 390px, and desktop, in both the
 - **Every header section is one jump away.** The command palette gained "Go to Speaking" and the 404 page gained Featured; a static check now compares both against the header.
 - **Audit.** HTML validates (the validator does not know the two video attributes `disablepictureinpicture` and `disableremoteplayback`, which browsers support). axe-core is clean on the whole home page and the 404 page at 1288px and 390px in both themes. Lighthouse: accessibility, best practices, and SEO 100 on mobile and desktop; performance 99 on desktop.
 - **Tests.** New checks in `test_carousel_controls` (order and pause) and `test_static` (nav, image loading); each failed on the code before. Tests that found a slide by its place now find it by what it holds. The suite is 20 modules, 211 tests.
+
+Later, on Nov 28, 2026: "Speaking" became "Conference Talks" at the owner's request ("Talks" in the header and on the 404 page; the palette command is "Go to Conference Talks"), its two cards run newest first, and the About pillar says "conference talks". The id stays `#speaking`, so links already shared keep working. A static check pins the name and the order.
 
 Extra pre-push checks for this change: with motion on, press pause on Featured In on a phone and confirm the slide holds; turn on Reduce motion and confirm the pause button goes; open `/nope` and confirm Featured is in the list.
 

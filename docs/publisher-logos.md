@@ -1,6 +1,6 @@
 # Publisher Logos
 
-Published Writing, Speaking, and the Featured In captions open with a publisher masthead: the publisher's logo (or its name in the site's own type), a pill for the kind of piece, then the date. Every publisher on the page now has its logo in place (added by the owner on Nov 2, 2026).
+Published Writing, Conference Talks, and the Featured In captions open with a publisher masthead: the publisher's logo (or its name in the site's own type), a pill for the kind of piece, then the date. Every publisher on the page now has its logo in place (added by the owner on Nov 2, 2026).
 
 ## Where logos come from
 
@@ -26,8 +26,8 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
    | Foojay | `foojay` | Published Writing |
    | CRM Magazine | `crmmagazine` | Published Writing |
    | Platform Engineering | `platformengineering` | Published Writing |
-   | Marketplace Risk | `marketplacerisk` | Speaking |
-   | NICE-TEAS ASIA | `niceteas` | Speaking |
+   | Marketplace Risk | `marketplacerisk` | Conference Talks |
+   | NICE-TEAS ASIA | `niceteas` | Conference Talks |
    | Label Your Data | `labelyourdata` | Featured In (three slides) |
    | Informatics Magazine | `informatics` | Featured In (eight slides) |
    | CTO Sync | `ctosync` | Featured In (seven slides) |
@@ -60,7 +60,7 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 
 ## How logos are sized
 
-- **One logo box per section.** Published Writing reserves 36px, Featured In 40px, Speaking 52px (`--logo-box` in `style.css`). Every masthead in a section is that tall, so the dates and titles of cards side by side line up whatever logo each card carries.
+- **One logo box per section.** Published Writing reserves 36px, Featured In 40px, Conference Talks 52px (`--logo-box` in `style.css`). Every masthead in a section is that tall, so the dates and titles of cards side by side line up whatever logo each card carries.
 - **Each logo its own height inside the box (`--h`), for equal visual weight.** A long, heavy wordmark is drawn shorter than a compact mark: roughly the equal-area rule, height in proportion to 1 over the square root of the aspect ratio, then checked by eye in both themes. Today: TDWI 30px, AI Loves Data 20px (19px for the dark file), ExchangeWire 21px, eSecurity Planet 27px, Foojay 33px (a compact mark), informatics 30px, CTO Sync 34px (a compact mark), Tech Magazine 28px, Label Your Data 34px, NICE-TEAS 38px, Marketplace Risk 58px light (the file has wide transparent margins, trimmed from layout with negative margins) and 44px dark, CIO Grid 30px, AZ Big Media 27px, PRAPI 36px (a compact mark), Interview Focus 22px, Block Telegraph 31px, Transit Tomorrow 28px, Grit Daily 35px, Smartech Daily 32px, Customer Relations 28px.
 - **Logos are only scaled.** No colour, crop, or filter is applied to any file. The one exception to the file's own framing is Smartech Daily, below: its transparent margin was trimmed, not its artwork.
 - **Dark mode chips.** A logo drawn for light backgrounds sits on a white chip as tall as the section's logo box, with the logo centred, so every chip in a section matches. Logos that carry their own background (the NICE-TEAS tile, marked `noplate`, and the Label Your Data badge) and files made for dark (`for-dark`) take no chip. **Dark plates:** a logo drawn in white or light colours sits on a dark plate (`class="darkplate"`, slate #0f172a, the full logo-box height) in both themes, because it is invisible on a light page and on the white chip. CIO Grid and Block Telegraph take the dark plate.

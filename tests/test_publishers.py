@@ -180,8 +180,9 @@ class MastheadTest(BrowserTestCase):
         # Page order: the articles newest first (Nov 26, 2026), then the
         # build log below the carousel.
         self.assertEqual(["CRM Magazine", "Foojay", "eSecurity Planet", "Platform Engineering", "ExchangeWire", "AI Loves Data", "TDWI Upside", "stackhidden.com"], column("SELECT outlet FROM writing"))
-        self.assertEqual(["Marketplace Risk", "NICE-TEAS ASIA 2026"], column("SELECT venue FROM talks"))
-        self.assertEqual(["delivered", "upcoming"], column("SELECT status FROM talks"))
+        # Newest first since Nov 28, 2026, like the carousels.
+        self.assertEqual(["NICE-TEAS ASIA 2026", "Marketplace Risk"], column("SELECT venue FROM talks"))
+        self.assertEqual(["upcoming", "delivered"], column("SELECT status FROM talks"))
         # Oldest first as recorded; the page shows them newest first.
         self.assertEqual(
             [

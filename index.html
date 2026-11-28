@@ -118,7 +118,7 @@
     <a href="#engineering">Engineering</a>
     <a href="#writing">Writing</a>
     <a href="#featured">Featured</a>
-    <a href="#speaking">Speaking</a>
+    <a href="#speaking">Talks</a>
     <a href="#query">Query</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -522,7 +522,7 @@
   <section class="panel pillar">
     <p class="meta">Separate from my role at Amazon</p>
     <h2>In My Own Name: Research, Writing, and Speaking</h2>
-    <p>Alongside my engineering job, I keep an independent body of work: research on data lineage, articles in the trade press, a conference talk, and expert commentary when practitioners and journalists ask. It is researched, written, and spoken in my own name, and it stands apart from my work at Amazon. The sections below are that record: the lineage research, the writing, the features, and the speaking.</p>
+    <p>Alongside my engineering job, I keep an independent body of work: research on data lineage, articles in the trade press, conference talks, and expert commentary when practitioners and journalists ask. It is researched, written, and spoken in my own name, and it stands apart from my work at Amazon. The sections below are that record: the lineage research, the writing, the features, and the speaking.</p>
   </section>
 
   <section id="lineage" class="panel">
@@ -1320,12 +1320,26 @@
     </div>
   </section>
 
-    <!-- Speaking: confirmed engagements only, with the venue and date as announced.
-         Each talk is a card with the same publisher masthead as Published
-         Writing (v5), including a logo slot; see docs/publisher-logos.md. -->
+    <!-- Conference Talks (named Speaking until Nov 28, 2026; the id stays
+         #speaking so shared links keep working, and the header link reads
+         "Talks"): confirmed engagements only, with the venue and date as
+         announced, newest first like the carousels. Each talk is a card
+         with the same publisher masthead as Published Writing (v5),
+         including a logo slot; see docs/publisher-logos.md. -->
 <section id="speaking">
-    <h2>Speaking</h2>
+    <h2>Conference Talks</h2>
     <div class="cards">
+      <article class="card pub-card talk">
+        <div class="pub-head">
+          <span class="pub-mark"><img class="pub-logo noplate" src="assets/logos/niceteas.svg" alt="" width="190" height="38" loading="lazy" decoding="async"></span>
+          <p class="pub-name">NICE-TEAS ASIA 2026</p>
+          <span class="pub-kind">Accepted paper</span>
+        </div>
+        <p class="meta pub-date">Hanoi &middot; Presenting digitally on December 3, 2026</p>
+        <h3>Scalable and Latency-Aware Real-Time Ingestion and Adaptive Search-Indexing with Advertisement Campaign Significance Analysis Using BC-SARSA</h3>
+        <p>Paper 1382, accepted for presentation at the 4th Networking International Conference on Emerging Trends in Expert Systems, Applications and Security, ASIA. The work covers real-time ingestion with Apache Kafka, campaign significance prediction, and adaptive search indexing with BC-SARSA. Accepted for presentation; not yet published.</p>
+        <p><a href="https://asia.nice-teas.com/" target="_blank" rel="noopener">Conference site, NICE-TEAS ASIA</a></p>
+      </article>
       <article class="card pub-card talk">
         <div class="pub-head">
           <span class="pub-mark"><img class="pub-logo for-light" src="assets/logos/marketplacerisk.png" alt="" width="113" height="58" loading="lazy" decoding="async">
@@ -1338,17 +1352,6 @@
         <p>Conference talk on automated data quality in production pipelines, and why governance has to live inside the pipeline, not in a policy document beside it.</p>
         <p>About the conference: the Marketplace Risk Management Conference describes itself as the world's largest event dedicated to digital risk, trust and safety, compliance, and fraud prevention for online marketplaces, digital platforms, and fintechs.</p>
         <p><a href="https://www.marketplacerisk.com/new-york-conference-speakers/vishnuvardhan-reddy-kaithapuram" target="_blank" rel="noopener">My speaker page at Marketplace Risk</a></p>
-      </article>
-      <article class="card pub-card talk">
-        <div class="pub-head">
-          <span class="pub-mark"><img class="pub-logo noplate" src="assets/logos/niceteas.svg" alt="" width="190" height="38" loading="lazy" decoding="async"></span>
-          <p class="pub-name">NICE-TEAS ASIA 2026</p>
-          <span class="pub-kind">Accepted paper</span>
-        </div>
-        <p class="meta pub-date">Hanoi &middot; Presenting digitally on December 3, 2026</p>
-        <h3>Scalable and Latency-Aware Real-Time Ingestion and Adaptive Search-Indexing with Advertisement Campaign Significance Analysis Using BC-SARSA</h3>
-        <p>Paper 1382, accepted for presentation at the 4th Networking International Conference on Emerging Trends in Expert Systems, Applications and Security, ASIA. The work covers real-time ingestion with Apache Kafka, campaign significance prediction, and adaptive search indexing with BC-SARSA. Accepted for presentation; not yet published.</p>
-        <p><a href="https://asia.nice-teas.com/" target="_blank" rel="noopener">Conference site, NICE-TEAS ASIA</a></p>
       </article>
     </div>
   </section>
@@ -1468,6 +1471,6 @@
      again once the console is back in view. -->
 <button type="button" id="backToQuery" hidden>Back to your query</button>
 
-<script src="app.js?v=3307a313d8"></script>
+<script src="app.js?v=8815ce535d"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@ Nothing is fetched and nothing leaves the browser.
 | Table | Columns | Read from |
 | --- | --- | --- |
 | `writing` | outlet, kind, title, date, url | Published Writing cards: the masthead, the heading, the date line, the link |
-| `talks` | venue, kind, title, date, status | Speaking cards. `status` is `delivered` before today's date and `upcoming` after |
+| `talks` | venue, kind, title, date, status | Conference Talks cards, newest first. `status` is `delivered` before today's date and `upcoming` after |
 | `featured` | outlet, kind, title, date, url | Featured In captions |
 | `roles` | company, title, start, end, months, location | Experience. `end` is NULL for the current role; `months` counts inclusively, as LinkedIn does |
 | `education` | school, degree, start, end | Education |
