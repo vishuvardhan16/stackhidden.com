@@ -742,7 +742,7 @@
 
     <!-- Featured in: named expert quotes. Short excerpts only, always attributed and linked to the source article. -->
 <section id="featured" class="panel">
-    <h2>Featured In <span class="section-count">50</span></h2>
+    <h2>Featured In <span class="section-count">53</span></h2>
     <!-- Featured quotes in an auto-advancing carousel (5 seconds per
          slide, app.js), one slide per published quote: the six from
          Sep 30 to Nov 4, 2026 (Label Your Data, Informatics Magazine,
@@ -754,7 +754,9 @@
          AZ Big Media, PRAPI, and Customer Relations, and one more added
          Nov 28, 2026, placement #47: CIO Grid, and three more added
          Nov 29, 2026, placements #48 to #50: Tech Magazine, Informatics
-         Magazine, and CTO Sync.
+         Magazine, and CTO Sync, and three more added Nov 30, 2026,
+         placements #51 to #53: Informatics Magazine, CTO Sync, and
+         CIO Grid.
 
          Newest first (Nov 26, 2026, at the owner's request): a visitor
          opens on the latest quote, and a new one goes at the top. Quotes
@@ -769,7 +771,7 @@
          as expanded or collapsed, and works with JavaScript off. Each
          quote is the text as published, word for word, spelling
          included ("favour", "prioritise"); tests/test_carousel.py pins
-         all fifty. An open quote holds its slide: the carousel does not
+         all fifty-three. An open quote holds its slide: the carousel does not
          advance away from someone reading it.
 
          Credit sits on the slide it belongs to (Nov 6, 2026, at the
@@ -786,6 +788,39 @@
     <div class="carousel" id="quoteCarousel">
       <div class="carousel-stage">
       <div class="carousel-track">
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://ciogrid.com/qa/how-it-leaders-handle-unsanctioned-business-software/" target="_blank" rel="noopener">How IT Leaders Handle Unsanctioned Business Software</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ciogrid.com/qa/how-it-leaders-handle-unsanctioned-business-software/"><p>I don't begin with a ban on the tool. I begin by asking what problem it solved that the formal process did not. A business team that adopts software outside IT is telling me the formal process was too slow, or it did not cover their case. If I ban the tool, I lose the initiative and the team finds another tool. If I bring it in, I have to make it safe. The boundary I'm using is the same gate I use for an agent. A tool can only make it into our work if it can be mapped to the entity IDs it touches, validated at ingestion, and given an evaluation set and a named owner. I wrote about this for Platform Engineering: an agent is a production workload, and I demand evaluation gates, observability and rollback before it ships. I use the same test for an unsanctioned tool. If it cannot pass those checks, it stays outside, and I very clearly state what it would have to pass. The most helpful conversation was in our monthly roadmap review. Each item re-makes its case in three lines. The team who introduced the tool has to re-make its case against the formal process. Usually that conversation reveals the real gap. This is how we dealt with a source with no clean mapping in our incremental refresh work. We didn't push it into the refresh. We stopped, fixed its mapping, and only moved on when the refresh was clean. The team maintained the initiative because the tool was not banned. It was put in a safer arrangement with a named owner, a data contract and a date to judge it by.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/how-software-teams-deliver-major-changes-without-disrupting-customers/" target="_blank" rel="noopener">How Software Teams Deliver Major Changes Without Disrupting Customers</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/how-software-teams-deliver-major-changes-without-disrupting-customers/"><p>I decide how much change to take on at once by asking myself what can be validated by the team before the next release. If a change can't be validated and rolled back on its own, it is too big to do in one shot. That's the test I use for an agent, too. It is a production workload. I demand evaluation gates, observability and rollback before it ships. A big change that can't get through those gates alone, is not a big change. It's a whole bunch of changes disguised as one. The most useful planning decision was to sequence the work by insight family, and continue to run the old refresh for each family, until the new one was clean. When we did our incremental refresh, we removed 4,290 lines of old pipeline code. We didn't stop the reports to do so. We moved families one by one. When one family lagged we paused, fixed its mapping, and moved on only when the refresh was clean. Only one family moved at a time, so customers kept the reports they depended on, and the team kept its planned work. I also protected capacity for the change itself. I think of platform health as system rent which is a set percentage of capacity that is off the table before feature planning even starts and that percentage doesn't change when a deadline is approaching. In our monthly roadmap review, each item re-justifies itself in three lines and I rank what's left by its cost of delay. A family that keeps a decision waiting costs more than one that can wait for the next review. That gave the team a clear order and gave customers a clear reason why their report was safe while we worked behind it.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/how-analytics-teams-reduce-technical-debt-without-disrupting-reporting/" target="_blank" rel="noopener">How Analytics Teams Reduce Technical Debt Without Disrupting Reporting</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/how-analytics-teams-reduce-technical-debt-without-disrupting-reporting/"><p>The reports keep running. I reduce technical debt one family at a time. I don't stop the reports to clean up the pipeline behind them. I migrate one insight family at a time to the new refresh, and keep the old refresh running for that family until the new one is clean. That's what we did with the incremental refresh work. We removed 4,290 lines of legacy pipeline code. We transitioned insight families one at a time. When one family lagged, we paused, fixed its mapping, and moved on only when the refresh was clean. The report they relied on was still there and we fixed the family behind it. So the colleagues never lost a report. The lesson that changed the way we prevent new complexity is that technical debt becomes urgent when it accrues interest on every unrelated change. A little debt in a shared pipeline slows down every subsequent change, because every change has to work around it. So I think of platform health as system rent. Before feature planning begins, a fixed portion of capacity is allocated to that work, and that portion does not change as a deadline gets tight. I also turn away new complexity on the doorstep. A new source record must be mapped to an entity ID, validated at ingestion, and assigned an evaluation set before it can enter a playbook. If it doesn't pass those checks, it's not coming in. That's the same gate I use for an agent. It is a production workload. I demand evaluation gates, observability and rollback before it ships. The cleanup taught me that debt is not a one-time project. It is a rent I pay every month, so it never gets big enough to interrupt the reports again.</p></blockquote>
+          </details>
+        </figure>
         <figure class="slide">
           <figcaption>
             <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
@@ -1345,7 +1380,7 @@
            quiet. Hidden without JavaScript, when every slide shows. -->
       <div class="carousel-controls">
         <button type="button" class="carousel-btn carousel-play" id="quotePlay" aria-label="Pause the quotes"><svg class="icon-pause" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.6v8.8L12.3 8z"/></svg></button>
-        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">50</span></p>
+        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">53</span></p>
         <span class="carousel-meter" aria-hidden="true"><span class="carousel-meter-fill"></span></span>
         <div class="carousel-arrows">
           <button type="button" class="carousel-btn" id="quotePrev" aria-label="Previous quote"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>

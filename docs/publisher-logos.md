@@ -29,10 +29,10 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
    | Marketplace Risk | `marketplacerisk` | Conference Talks |
    | NICE-TEAS ASIA | `niceteas` | Conference Talks |
    | Label Your Data | `labelyourdata` | Featured In (three slides) |
-   | Informatics Magazine | `informatics` | Featured In (eight slides) |
-   | CTO Sync | `ctosync` | Featured In (seven slides) |
+   | Informatics Magazine | `informatics` | Featured In (nine slides) |
+   | CTO Sync | `ctosync` | Featured In (eight slides) |
    | Tech Magazine | `techmagazine` | Featured In (seven slides) |
-   | CIO Grid | `ciogrid` | Featured In (nine slides) |
+   | CIO Grid | `ciogrid` | Featured In (ten slides) |
    | AZ Big Media | `azbigmedia` | Featured In |
    | PRAPI | `prapi` | Featured In |
    | Interview Focus | `interviewfocus` | Featured In (two slides) |
@@ -83,6 +83,7 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 - **Grit Daily**'s file is the official PNG from gritdaily.com's uploads (600x189, 6 KB), added Nov 20, 2026, scaled to 333x105 (22 KB), three times its shown height, per the PNG route above; the artwork is otherwise unchanged. Its tagline ("The Premier Startup News Hub.") is baked into the image and reads tiny at masthead size; logos are never cropped, so it stays.
 - **Smartech Daily**'s file is the official PNG from smartechdaily.com's uploads (450x100, 10 KB), added Nov 20, 2026. The file carries 42px of transparent canvas on its left, which would have put its artwork 12px in at display size, outside the 4px pin; the transparent margin was trimmed (content 363x89), then the file was scaled to 393x96 (23 KB), three times its shown height of 32px. No artwork was removed.
 - **PRAPI**'s file is the official SVG from prapi.dev's brand page (`prapi-logo-mark.svg`, 696 bytes), added Nov 20, 2026. It is the full "prapi.dev" wordmark in near-black (#0F0F0F), so it takes the usual white chip in dark mode.
+- **Semiconductor Magazine** (placement #54, Nov 30, 2026) is not yet on the page: its only logo file is the official header PNG from the publisher's image host (`https://featured-com-images.s3.us-west-1.amazonaws.com/featured-sites/semiconductormagazine.com/sanity/9ow945y9/614155ab0275b01f6de83abfe86d6113649b6d94-600x125.png`, 600x125 native). It needs downloading, scaling to about three times its shown height per the PNG route above, and uploading through the live browser with the owner's GitHub session — the connector snapshot push cannot carry binary files. The slide itself is ready to add once the file lands: the full first paragraph is on the publisher page at `https://semiconductormagazine.com/qa/how-semiconductor-teams-turn-technical-risks-into-timely-decisions/`, section "Lead With Cost-of-Delay Impact", 3rd of 6, and the counts then go 53 to 54.
 - **Customer Relations**' file is the official SVG from the publisher's featured-image host (525x120, 16 KB), added Nov 26, 2026. It is the full wordmark in black (#000000) with a mint-green mark (#4ffbce), so it takes the usual white chip in dark mode.
 
 ## Removing one
