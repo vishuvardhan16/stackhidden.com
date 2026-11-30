@@ -49,7 +49,7 @@ class MastheadTest(BrowserTestCase):
                 slot: !!el.querySelector('.pub-mark')
             }))"""
         )
-        self.assertEqual(8 + 2 + 53, len(heads))
+        self.assertEqual(8 + 2 + 65, len(heads))
         for head in heads:
             with self.subTest(head=head):
                 self.assertTrue(head["name"] and head["kind"] and head["slot"])
@@ -238,7 +238,19 @@ class MastheadTest(BrowserTestCase):
              "Communicating Software Delivery Estimates to Business Leaders",
              "How Analytics Teams Reduce Technical Debt Without Disrupting Reporting",
              "How Software Teams Deliver Major Changes Without Disrupting Customers",
-             "How IT Leaders Handle Unsanctioned Business Software"][::-1],
+             "How IT Leaders Handle Unsanctioned Business Software",
+             "How Semiconductor Teams Turn Technical Risks Into Timely Decisions",
+             "Common Cybersecurity Compliance Misconceptions Debunked",
+             "Effective Vendor Management in the Cloud: Lessons Learned",
+             "Overcoming The Challenges Of Sustainable Transit: Insights From City Planners",
+             "DeFi Interoperability: Experts Weigh In On Its Potential",
+             "Tech Sustainability: Expert Advice for a Greener Future",
+             "Building Trust In Autonomous Vehicles: Insights From Industry Leaders",
+             "Overlooked Limitations of Blockchain: Insights from Experts",
+             "Leveraging Risk: Crypto & Forex Traders Share Their Strategies",
+             "Staying Ahead of the Curve: Cybersecurity Regulations and Compliance",
+             "Fostering Collaboration in Digital Identity Management: Tips & Resources",
+             "Improving Transit Stop Safety: Recommendations From The Community"][::-1],
             column("SELECT title FROM featured"),
         )
 
@@ -437,7 +449,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = self.page.evaluate(CAPTION_GAPS)
-                self.assertEqual(53, len(gaps))
+                self.assertEqual(65, len(gaps))
                 self.assertTrue(all(g >= 8 for g in gaps), gaps)
 
     def test_an_open_quote_never_runs_under_the_controls(self) -> None:
@@ -449,7 +461,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = []
-                for i in range(53):
+                for i in range(65):
                     self.page.evaluate(f"document.getElementById('quoteCarousel').goToSlide({i})")
                     self.page.evaluate("document.querySelector('#quoteCarousel .slide.on details').open = true")
                     gaps.append(self.page.evaluate(OPEN_QUOTE_GAP))
