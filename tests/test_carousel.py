@@ -25,10 +25,9 @@ from helpers import BrowserTestCase
 # publisher page the same way. The three added Nov 29, 2026,
 # placements #48 to #50, were read off the live publisher pages the
 # same way. The three added Nov 30, 2026, placements #51 to #53,
-# were read off the live publisher pages the same way. (Placement
-# #54, Semiconductor Magazine, is not yet on the page: its only logo
-# file is a PNG, which the snapshot push cannot carry; see
-# docs/publisher-logos.md.)
+# were read off the live publisher pages the same way. The twelve added
+# Nov 30, 2026, placements #54 to #65, were read off the live publisher
+# pages the same way.
 # The carousel shows them newest first since Nov 26, 2026 (SHOWN).
 SLIDES = [
     (
@@ -379,6 +378,106 @@ SLIDES = [
         "the initiative because the tool was not banned. It was put in a safer arrangement with a named "
         "owner, a data contract and a date to judge it by.",
     ),
+    (
+        "How Semiconductor Teams Turn Technical Risks Into Timely Decisions",
+        "The practice that gets leaders to act when my team finds a significant technical risk is to "
+        "communicate it the way we communicate an outage. Impact first, workaround second, next update "
+        "time third, and cause only when it is confirmed. One risk described as a technical detail gets "
+        "put off. One risk described as its impact on the refresh, on the advertisers waiting on it and "
+        "on what we will do if it lands, gets a decision. The one thing that has helped us get to a "
+        "timely decision is the three-line case that we restate every monthly roadmap review: the "
+        "outcome, the decision it changes and the owner. A risk that can't be restated that way is not "
+        "ready for a decision, so we go back and find the impact before we ask for one. In our "
+        "incremental refresh work, we stopped and fixed the mapping of an insight family when it lagged, "
+        "rather than push on. The cost of delay was visible: a family that slips is a refresh advertisers "
+        "wait on. Ranking by cost of delay makes the trade-off concrete for leaders, and platform health "
+        "is protected as system rent before feature planning, so the risk is never framed as engineering "
+        "vs delivery. The framing is: what slips, for whom, and when will we know. If we have an "
+        "unconfirmed cause we withhold that and say so. A guessed cause costs more trust than an honest "
+        "unknown.",
+    ),
+    (
+        "Common Cybersecurity Compliance Misconceptions Debunked",
+        "The misconception I run into most is that passing a compliance audit means the data is actually "
+        "protected.",
+    ),
+    (
+        "Effective Vendor Management in the Cloud: Lessons Learned",
+        "The lesson that cost me the most time to learn is that a cloud vendor relationship is a data "
+        "relationship. The contract, the account calls, the roadmap sessions, all of that matters less "
+        "than one question: when the vendor changes something on their side, how do you find out, and how "
+        "fast. Vendors upgrade schemas, deprecate fields, and adjust behaviour in ways that are routine "
+        "for them and breaking for a pipeline that trusted the old shape. If your first notice is a wrong "
+        "number in a report your customers read, the relationship was never managed, whatever the meeting "
+        "calendar says.",
+    ),
+    (
+        "Overcoming The Challenges Of Sustainable Transit: Insights From City Planners",
+        "In my opinion the biggest obstacle is not technology and not even money in total. It is how the "
+        "money is shaped. Cities find it far easier to fund a new line, a new fleet, a ribbon-cutting, "
+        "than to fund the unglamorous operations that make transit worth using every day: frequency, "
+        "reliability, clean stations, working real-time information.",
+    ),
+    (
+        "DeFi Interoperability: Experts Weigh In On Its Potential",
+        "Interoperability in DeFi is usually discussed as a movement problem: how an asset gets from one "
+        "chain to another. Bridges solve movement. The failures start after the asset arrives, because "
+        "what arrived is not quite what left. Two chains can hold tokens with the same name that carry "
+        "different issuers, different reserves, and different rules. Systems downstream treat them as "
+        "identical because the symbol matches. That is a data problem wearing a finance costume, and I "
+        "have watched the same mistake in ordinary enterprise pipelines for years: two fields with the "
+        "same name, quietly meaning different things, joined together by someone who trusted the label.",
+    ),
+    (
+        "Tech Sustainability: Expert Advice for a Greener Future",
+        "My advice to tech companies is to treat data retention as a sustainability decision, because it "
+        "is one, whether it is labelled that way or not.",
+    ),
+    (
+        "Building Trust In Autonomous Vehicles: Insights From Industry Leaders",
+        "Trust in autonomous vehicles will not be built by safety statistics, because the public cannot "
+        "check them. A company announces millions of miles driven and a crash rate better than human "
+        "drivers, and a reasonable person has no way to know what counted as a mile, what counted as a "
+        "crash, or which hard drives full of edge cases were left out. In measurement work, I wrote that "
+        "a figure should be read as an estimate with provenance: how much of it was seen, how much was "
+        "inferred, how it might still change. Safety numbers deserve the same treatment, and the "
+        "companies that publish their definitions alongside their numbers will be believed sooner than "
+        "the ones with the largest numbers.",
+    ),
+    (
+        "Overlooked Limitations of Blockchain: Insights from Experts",
+        "The drawback I see overlooked is that immutability collides with ordinary data obligations. My "
+        "work is data governance, and the rules there are unglamorous: data has retention limits, records "
+        "get corrected, and some data must be deleted on schedule or on request. A ledger designed so "
+        "nothing can ever be removed does not exempt anyone from those rules. It just makes obeying them "
+        "harder. Bad data, unlawful data, or a plain mistake written to a chain stays there, and the "
+        "organisation still owns the consequences.",
+    ),
+    (
+        "Leveraging Risk: Crypto & Forex Traders Share Their Strategies",
+        "My work is building data and AI systems at Amazon Advertising, where the expensive mistakes are "
+        "the ones that amplify quietly. That is how I look at leverage. It does not change whether you "
+        "are right about a trade. It changes how much being wrong costs, and how fast it costs it.",
+    ),
+    (
+        "Staying Ahead of the Curve: Cybersecurity Regulations and Compliance",
+        "I stopped treating regulation as reading material a while ago. A new rule, read once and filed, "
+        "changes nothing in a system. What works is treating a regulation the way an engineer treats a "
+        "requirements change: someone owns it, it gets translated into specific controls, and each control "
+        "ends up attached to a data flow with a test that shows whether it is actually happening. That "
+        "translation step is where most companies quietly fail. The legal summary circulates, everyone "
+        "nods, and the pipelines keep doing what they were doing.",
+    ),
+    (
+        "Fostering Collaboration in Digital Identity Management: Tips & Resources",
+        "I build data pipelines and access controls around them, so I deal with the same question identity "
+        "teams deal with: who should be able to reach what, and how do you prove it later.",
+    ),
+    (
+        "Improving Transit Stop Safety: Recommendations From The Community",
+        "One specific recommendation: treat every bus stop and station as a source of data, and close the "
+        "loop visibly when the data says something is wrong.",
+    ),
 ]
 SHOWN = SLIDES[::-1]
 
@@ -411,19 +510,20 @@ class CarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 53 slides since Nov 30, 2026: the six from Sep 30 to Nov 4,
+        # 65 slides since Nov 30, 2026: the six from Sep 30 to Nov 4,
         # then twenty-nine more, placements #7 to #35, eleven more,
         # placements #36 to #46, one more, placement #47, and three more,
-        # placements #48 to #50, and three more, placements #51 to #53. The
+        # placements #48 to #50, and three more, placements #51 to #53, and
+        # twelve more, placements #54 to #65. The
         # counter replaced 46 dots that day.
-        self.assertEqual(53, slides.count())
-        self.assertEqual("1 / 53", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual(65, slides.count())
+        self.assertEqual("1 / 65", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#quoteNext")
 
-        self.assertEqual("2 / 53", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 65", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
@@ -483,7 +583,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # headline to its toggle and then to the arrows, never into a
         # slide that is not showing.
         self.assertEqual(
-            [False] + [True] * 52,
+            [False] + [True] * 64,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
         self.page.focus("#quoteCarousel .slide.on .slide-title a")
@@ -500,7 +600,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # The next slide becomes the only reachable one.
         self.page.click("#quoteNext")
         self.assertEqual(
-            [True, False] + [True] * 51,
+            [True, False] + [True] * 63,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
 
@@ -509,7 +609,7 @@ class HeadlineFirstTest(BrowserTestCase):
         self.page.click("#quoteCarousel .slide.on summary")
         self.assertGreater(self.page.evaluate(TRACK_HEIGHT), closed)
         self.page.click("#quoteNext")
-        self.assertEqual([False] * 53, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
+        self.assertEqual([False] * 65, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
         self.assertEqual(closed, self.page.evaluate(TRACK_HEIGHT))
         self.page.click("#quotePrev")
         self.assertEqual("Read my quote", self.summary_text())
@@ -553,7 +653,7 @@ class PrintTest(BrowserTestCase):
                 toggle: getComputedStyle(s.querySelector('summary')).display
             }))"""
         )
-        self.assertEqual([{"quote": True, "toggle": "none"}] * 53, printed)
+        self.assertEqual([{"quote": True, "toggle": "none"}] * 65, printed)
         # One after another, not stacked in the carousel's shared cell.
         overlaps = self.page.evaluate(
             """() => { const r = [...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.getBoundingClientRect());
@@ -563,7 +663,7 @@ class PrintTest(BrowserTestCase):
         self.page.evaluate("window.dispatchEvent(new Event('afterprint'))")
         self.page.emulate_media(media="screen")
         self.assertEqual(
-            [True] + [False] * 52,
+            [True] + [False] * 64,
             [s["open"] for s in self.page.evaluate(SLIDE_STATE)],
         )
 
