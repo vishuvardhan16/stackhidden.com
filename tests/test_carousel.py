@@ -24,7 +24,11 @@ from helpers import BrowserTestCase
 # The one added Nov 28, 2026, placement #47, was read off the live
 # publisher page the same way. The three added Nov 29, 2026,
 # placements #48 to #50, were read off the live publisher pages the
-# same way.
+# same way. The three added Nov 30, 2026, placements #51 to #53,
+# were read off the live publisher pages the same way. (Placement
+# #54, Semiconductor Magazine, is not yet on the page: its only logo
+# file is a PNG, which the snapshot push cannot carry; see
+# docs/publisher-logos.md.)
 # The carousel shows them newest first since Nov 26, 2026 (SHOWN).
 SLIDES = [
     (
@@ -316,6 +320,65 @@ SLIDES = [
         "provenance, so anyone reading them can see how much is observed and how much is estimated. An "
         "estimate with its provenance attached is easier to trust than a single confident date.",
     ),
+    (
+        "How Analytics Teams Reduce Technical Debt Without Disrupting Reporting",
+        "The reports keep running. I reduce technical debt one family at a time. I don't stop the reports to "
+        "clean up the pipeline behind them. I migrate one insight family at a time to the new refresh, and "
+        "keep the old refresh running for that family until the new one is clean. That's what we did with the "
+        "incremental refresh work. We removed 4,290 lines of legacy pipeline code. We transitioned insight "
+        "families one at a time. When one family lagged, we paused, fixed its mapping, and moved on only "
+        "when the refresh was clean. The report they relied on was still there and we fixed the family "
+        "behind it. So the colleagues never lost a report. The lesson that changed the way we prevent new "
+        "complexity is that technical debt becomes urgent when it accrues interest on every unrelated "
+        "change. A little debt in a shared pipeline slows down every subsequent change, because every change "
+        "has to work around it. So I think of platform health as system rent. Before feature planning "
+        "begins, a fixed portion of capacity is allocated to that work, and that portion does not change as "
+        "a deadline gets tight. I also turn away new complexity on the doorstep. A new source record must "
+        "be mapped to an entity ID, validated at ingestion, and assigned an evaluation set before it can "
+        "enter a playbook. If it doesn't pass those checks, it's not coming in. That's the same gate I use "
+        "for an agent. It is a production workload. I demand evaluation gates, observability and rollback "
+        "before it ships. The cleanup taught me that debt is not a one-time project. It is a rent I pay "
+        "every month, so it never gets big enough to interrupt the reports again.",
+    ),
+    (
+        "How Software Teams Deliver Major Changes Without Disrupting Customers",
+        "I decide how much change to take on at once by asking myself what can be validated by the team "
+        "before the next release. If a change can't be validated and rolled back on its own, it is too big "
+        "to do in one shot. That's the test I use for an agent, too. It is a production workload. I demand "
+        "evaluation gates, observability and rollback before it ships. A big change that can't get through "
+        "those gates alone, is not a big change. It's a whole bunch of changes disguised as one. The most "
+        "useful planning decision was to sequence the work by insight family, and continue to run the old "
+        "refresh for each family, until the new one was clean. When we did our incremental refresh, we "
+        "removed 4,290 lines of old pipeline code. We didn't stop the reports to do so. We moved families "
+        "one by one. When one family lagged we paused, fixed its mapping, and moved on only when the "
+        "refresh was clean. Only one family moved at a time, so customers kept the reports they depended "
+        "on, and the team kept its planned work. I also protected capacity for the change itself. I think "
+        "of platform health as system rent which is a set percentage of capacity that is off the table "
+        "before feature planning even starts and that percentage doesn't change when a deadline is "
+        "approaching. In our monthly roadmap review, each item re-justifies itself in three lines and I "
+        "rank what's left by its cost of delay. A family that keeps a decision waiting costs more than one "
+        "that can wait for the next review. That gave the team a clear order and gave customers a clear "
+        "reason why their report was safe while we worked behind it.",
+    ),
+    (
+        "How IT Leaders Handle Unsanctioned Business Software",
+        "I don't begin with a ban on the tool. I begin by asking what problem it solved that the formal "
+        "process did not. A business team that adopts software outside IT is telling me the formal process "
+        "was too slow, or it did not cover their case. If I ban the tool, I lose the initiative and the "
+        "team finds another tool. If I bring it in, I have to make it safe. The boundary I'm using is the "
+        "same gate I use for an agent. A tool can only make it into our work if it can be mapped to the "
+        "entity IDs it touches, validated at ingestion, and given an evaluation set and a named owner. I "
+        "wrote about this for Platform Engineering: an agent is a production workload, and I demand "
+        "evaluation gates, observability and rollback before it ships. I use the same test for an "
+        "unsanctioned tool. If it cannot pass those checks, it stays outside, and I very clearly state what "
+        "it would have to pass. The most helpful conversation was in our monthly roadmap review. Each item "
+        "re-makes its case in three lines. The team who introduced the tool has to re-make its case against "
+        "the formal process. Usually that conversation reveals the real gap. This is how we dealt with a "
+        "source with no clean mapping in our incremental refresh work. We didn't push it into the refresh. "
+        "We stopped, fixed its mapping, and only moved on when the refresh was clean. The team maintained "
+        "the initiative because the tool was not banned. It was put in a safer arrangement with a named "
+        "owner, a data contract and a date to judge it by.",
+    ),
 ]
 SHOWN = SLIDES[::-1]
 
@@ -348,19 +411,19 @@ class CarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 50 slides since Nov 29, 2026: the six from Sep 30 to Nov 4,
+        # 53 slides since Nov 30, 2026: the six from Sep 30 to Nov 4,
         # then twenty-nine more, placements #7 to #35, eleven more,
         # placements #36 to #46, one more, placement #47, and three more,
-        # placements #48 to #50. The
+        # placements #48 to #50, and three more, placements #51 to #53. The
         # counter replaced 46 dots that day.
-        self.assertEqual(50, slides.count())
-        self.assertEqual("1 / 50", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual(53, slides.count())
+        self.assertEqual("1 / 53", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#quoteNext")
 
-        self.assertEqual("2 / 50", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 53", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
@@ -420,7 +483,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # headline to its toggle and then to the arrows, never into a
         # slide that is not showing.
         self.assertEqual(
-            [False] + [True] * 49,
+            [False] + [True] * 52,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
         self.page.focus("#quoteCarousel .slide.on .slide-title a")
@@ -437,7 +500,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # The next slide becomes the only reachable one.
         self.page.click("#quoteNext")
         self.assertEqual(
-            [True, False] + [True] * 48,
+            [True, False] + [True] * 51,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
 
@@ -446,7 +509,7 @@ class HeadlineFirstTest(BrowserTestCase):
         self.page.click("#quoteCarousel .slide.on summary")
         self.assertGreater(self.page.evaluate(TRACK_HEIGHT), closed)
         self.page.click("#quoteNext")
-        self.assertEqual([False] * 50, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
+        self.assertEqual([False] * 53, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
         self.assertEqual(closed, self.page.evaluate(TRACK_HEIGHT))
         self.page.click("#quotePrev")
         self.assertEqual("Read my quote", self.summary_text())
@@ -490,7 +553,7 @@ class PrintTest(BrowserTestCase):
                 toggle: getComputedStyle(s.querySelector('summary')).display
             }))"""
         )
-        self.assertEqual([{"quote": True, "toggle": "none"}] * 50, printed)
+        self.assertEqual([{"quote": True, "toggle": "none"}] * 53, printed)
         # One after another, not stacked in the carousel's shared cell.
         overlaps = self.page.evaluate(
             """() => { const r = [...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.getBoundingClientRect());
@@ -500,7 +563,7 @@ class PrintTest(BrowserTestCase):
         self.page.evaluate("window.dispatchEvent(new Event('afterprint'))")
         self.page.emulate_media(media="screen")
         self.assertEqual(
-            [True] + [False] * 49,
+            [True] + [False] * 52,
             [s["open"] for s in self.page.evaluate(SLIDE_STATE)],
         )
 
