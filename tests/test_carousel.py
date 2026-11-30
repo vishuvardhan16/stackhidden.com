@@ -22,7 +22,9 @@ from helpers import BrowserTestCase
 # file-sourced candidates did. The eleven added Nov 26, 2026, placements
 # #36 to #46, were read off the live publisher pages the same way.
 # The one added Nov 28, 2026, placement #47, was read off the live
-# publisher page the same way.
+# publisher page the same way. The three added Nov 29, 2026,
+# placements #48 to #50, were read off the live publisher pages the
+# same way.
 # The carousel shows them newest first since Nov 26, 2026 (SHOWN).
 SLIDES = [
     (
@@ -291,6 +293,29 @@ SLIDES = [
         "the amount of work delivered. I measure it by whether the decision the investment was supposed to "
         "inform became easier, faster or more trustworthy.",
     ),
+    (
+        "Hiring for Software Team Fit",
+        "The clearest signal I get is from pairing the candidate with the person who owns a real piece of "
+        "work. A coding exercise shows me what a candidate knows. A short session on real work shows me how "
+        "they ask questions when they do not know something, and whether they leave the work easier for the "
+        "next person to pick up.",
+    ),
+    (
+        "Prioritizing Analytics Requests Across Business Teams",
+        "When requests outnumber capacity, I make every request state its case the same way. In our monthly "
+        "roadmap review, every item restates its case in three lines: who it serves, what changes for them, "
+        "and what it costs to delay. We rank by cost of delay. A request that cannot say what waiting costs "
+        "goes to the back of the queue, however senior the person asking is. That rule keeps the argument on "
+        "the work itself.",
+    ),
+    (
+        "Communicating Software Delivery Estimates to Business Leaders",
+        "I help business leaders understand uncertainty by putting it in the estimate itself, in plain terms. "
+        "I present an estimate as a range with a reason. I say what the number depends on and what would "
+        "change it. That is the same practice we use for data. We publish conversions as estimates with "
+        "provenance, so anyone reading them can see how much is observed and how much is estimated. An "
+        "estimate with its provenance attached is easier to trust than a single confident date.",
+    ),
 ]
 SHOWN = SLIDES[::-1]
 
@@ -323,18 +348,19 @@ class CarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 47 slides since Nov 28, 2026: the six from Sep 30 to Nov 4,
+        # 50 slides since Nov 29, 2026: the six from Sep 30 to Nov 4,
         # then twenty-nine more, placements #7 to #35, eleven more,
-        # placements #36 to #46, and one more, placement #47. The
+        # placements #36 to #46, one more, placement #47, and three more,
+        # placements #48 to #50. The
         # counter replaced 46 dots that day.
-        self.assertEqual(47, slides.count())
-        self.assertEqual("1 / 47", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual(50, slides.count())
+        self.assertEqual("1 / 50", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#quoteNext")
 
-        self.assertEqual("2 / 47", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 50", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
@@ -394,7 +420,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # headline to its toggle and then to the arrows, never into a
         # slide that is not showing.
         self.assertEqual(
-            [False] + [True] * 46,
+            [False] + [True] * 49,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
         self.page.focus("#quoteCarousel .slide.on .slide-title a")
@@ -411,7 +437,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # The next slide becomes the only reachable one.
         self.page.click("#quoteNext")
         self.assertEqual(
-            [True, False] + [True] * 45,
+            [True, False] + [True] * 48,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
 
@@ -420,7 +446,7 @@ class HeadlineFirstTest(BrowserTestCase):
         self.page.click("#quoteCarousel .slide.on summary")
         self.assertGreater(self.page.evaluate(TRACK_HEIGHT), closed)
         self.page.click("#quoteNext")
-        self.assertEqual([False] * 47, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
+        self.assertEqual([False] * 50, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
         self.assertEqual(closed, self.page.evaluate(TRACK_HEIGHT))
         self.page.click("#quotePrev")
         self.assertEqual("Read my quote", self.summary_text())
@@ -464,7 +490,7 @@ class PrintTest(BrowserTestCase):
                 toggle: getComputedStyle(s.querySelector('summary')).display
             }))"""
         )
-        self.assertEqual([{"quote": True, "toggle": "none"}] * 47, printed)
+        self.assertEqual([{"quote": True, "toggle": "none"}] * 50, printed)
         # One after another, not stacked in the carousel's shared cell.
         overlaps = self.page.evaluate(
             """() => { const r = [...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.getBoundingClientRect());
@@ -474,7 +500,7 @@ class PrintTest(BrowserTestCase):
         self.page.evaluate("window.dispatchEvent(new Event('afterprint'))")
         self.page.emulate_media(media="screen")
         self.assertEqual(
-            [True] + [False] * 46,
+            [True] + [False] * 49,
             [s["open"] for s in self.page.evaluate(SLIDE_STATE)],
         )
 

@@ -742,7 +742,7 @@
 
     <!-- Featured in: named expert quotes. Short excerpts only, always attributed and linked to the source article. -->
 <section id="featured" class="panel">
-    <h2>Featured In <span class="section-count">47</span></h2>
+    <h2>Featured In <span class="section-count">50</span></h2>
     <!-- Featured quotes in an auto-advancing carousel (5 seconds per
          slide, app.js), one slide per published quote: the six from
          Sep 30 to Nov 4, 2026 (Label Your Data, Informatics Magazine,
@@ -752,7 +752,9 @@
          Informatics Magazine, CTO Sync, Interview Focus, Label Your Data,
          Block Telegraph, Transit Tomorrow, Grit Daily, Smartech Daily,
          AZ Big Media, PRAPI, and Customer Relations, and one more added
-         Nov 28, 2026, placement #47: CIO Grid.
+         Nov 28, 2026, placement #47: CIO Grid, and three more added
+         Nov 29, 2026, placements #48 to #50: Tech Magazine, Informatics
+         Magazine, and CTO Sync.
 
          Newest first (Nov 26, 2026, at the owner's request): a visitor
          opens on the latest quote, and a new one goes at the top. Quotes
@@ -767,7 +769,7 @@
          as expanded or collapsed, and works with JavaScript off. Each
          quote is the text as published, word for word, spelling
          included ("favour", "prioritise"); tests/test_carousel.py pins
-         all forty-six. An open quote holds its slide: the carousel does not
+         all fifty. An open quote holds its slide: the carousel does not
          advance away from someone reading it.
 
          Credit sits on the slide it belongs to (Nov 6, 2026, at the
@@ -784,6 +786,39 @@
     <div class="carousel" id="quoteCarousel">
       <div class="carousel-stage">
       <div class="carousel-track">
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/communicating-software-delivery-estimates-to-business-leaders/" target="_blank" rel="noopener">Communicating Software Delivery Estimates to Business Leaders</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/communicating-software-delivery-estimates-to-business-leaders/"><p>I help business leaders understand uncertainty by putting it in the estimate itself, in plain terms. I present an estimate as a range with a reason. I say what the number depends on and what would change it. That is the same practice we use for data. We publish conversions as estimates with provenance, so anyone reading them can see how much is observed and how much is estimated. An estimate with its provenance attached is easier to trust than a single confident date.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/prioritizing-analytics-requests-across-business-teams/" target="_blank" rel="noopener">Prioritizing Analytics Requests Across Business Teams</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/prioritizing-analytics-requests-across-business-teams/"><p>When requests outnumber capacity, I make every request state its case the same way. In our monthly roadmap review, every item restates its case in three lines: who it serves, what changes for them, and what it costs to delay. We rank by cost of delay. A request that cannot say what waiting costs goes to the back of the queue, however senior the person asking is. That rule keeps the argument on the work itself.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/techmagazine.png" alt="" width="134" height="28" loading="lazy" decoding="async"></span><p class="pub-name">Tech Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">November 30, 2026</p>
+            <h3 class="slide-title"><a href="https://techmagazine.io/qa/hiring-for-software-team-fit/" target="_blank" rel="noopener">Hiring for Software Team Fit</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techmagazine.io/qa/hiring-for-software-team-fit/"><p>The clearest signal I get is from pairing the candidate with the person who owns a real piece of work. A coding exercise shows me what a candidate knows. A short session on real work shows me how they ask questions when they do not know something, and whether they leave the work easier for the next person to pick up.</p></blockquote>
+          </details>
+        </figure>
         <figure class="slide">
           <figcaption>
             <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
@@ -1310,7 +1345,7 @@
            quiet. Hidden without JavaScript, when every slide shows. -->
       <div class="carousel-controls">
         <button type="button" class="carousel-btn carousel-play" id="quotePlay" aria-label="Pause the quotes"><svg class="icon-pause" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.6v8.8L12.3 8z"/></svg></button>
-        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">47</span></p>
+        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">50</span></p>
         <span class="carousel-meter" aria-hidden="true"><span class="carousel-meter-fill"></span></span>
         <div class="carousel-arrows">
           <button type="button" class="carousel-btn" id="quotePrev" aria-label="Previous quote"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>
