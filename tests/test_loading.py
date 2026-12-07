@@ -56,10 +56,12 @@ class LazyImagesTest(RequestLog):
             timeout=5000,
         )
         logos = self.page.evaluate("[...new Set([...document.querySelectorAll('#quoteCarousel img')].map(i => i.src))]")
-        # 14 distinct outlet logos across the 65 slides: the 12 from the
+        # 16 distinct outlet logos across the 79 slides: the 12 from the
         # Nov 20 build, plus Customer Relations, added Nov 26, 2026, plus
-        # Semiconductor Magazine, added Nov 30, 2026.
-        self.assertEqual(14, len(logos))
+        # Semiconductor Magazine, added Nov 30, 2026, plus
+        # InformationWeek and Freeduhm, added Dec 7, 2026. COO Insider
+        # shows its name in type, with no logo file.
+        self.assertEqual(16, len(logos))
         for logo in logos:
             with self.subTest(logo=logo):
                 self.assertIn(logo, self.requested)
