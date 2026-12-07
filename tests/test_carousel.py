@@ -27,7 +27,9 @@ from helpers import BrowserTestCase
 # same way. The three added Nov 30, 2026, placements #51 to #53,
 # were read off the live publisher pages the same way. The twelve added
 # Nov 30, 2026, placements #54 to #65, were read off the live publisher
-# pages the same way.
+# pages the same way. The fourteen added Dec 7, 2026, placements
+# #66 to #79, were read off the live publisher pages the same way
+# (the InformationWeek quote is the owner-approved direct quote).
 # The carousel shows them newest first since Nov 26, 2026 (SHOWN).
 SLIDES = [
     (
@@ -478,6 +480,62 @@ SLIDES = [
         "One specific recommendation: treat every bus stop and station as a source of data, and close the "
         "loop visibly when the data says something is wrong.",
     ),
+    (
+        'CIOs: The AI model you validated is already scheduled to die',
+        "Lineage has to carry model versions as nodes. Leave them out, and the graph has a hole right where the risk is. Once you can see the dependency, a retirement notice has an owner and a clock attached to it. Before that, it's just a surprise.",
+    ),
+    (
+        'Prioritizing Security Risks in Software Development',
+        'When feature deadlines and security work compete, I rank risks by exposure first, then by external deadlines, then by change tax. Exposure is what the risk can reach. A risk with wide exposure goes first even when it means a feature slips.',
+    ),
+    (
+        'Using Business Metrics Without Creating Bad Incentives',
+        'I learned this from publishing conversion numbers. Conversions in our system are part observed and part estimated, with delayed postbacks, so we publish them as estimates with the provenance attached: what was observed and what was estimated. Once a number ships without that context, teams start optimizing the number and lose sight of the outcome it was meant to measure.',
+    ),
+    (
+        'How Data Teams Avoid Misleading External Data',
+        'I judge an outside source by its lineage, not by its reputation. Before any external figure influences a business decision, I need to know where it came from, what was included and excluded, and how it was produced. If the source cannot show that, I do not use it, however plausible the number looks. That is the same rule I use for our own data: trust comes from one validated source teams can check, and a figure earns trust when the team can trace how it was produced.',
+    ),
+    (
+        'How Software Engineering Leaders Reset Troubled Projects',
+        'I reset the plan by cutting scope, not by compressing the schedule. When a project starts missing early milestones, the honest signal is that the plan was wrong, not that the team is slow. I bring the missed milestone to our monthly roadmap review, where every item restates its case in three lines: what it changes, who it affects, and what comes next. The item that cannot make its case in three lines is the one that gets cut or moved. That is how I protect the team from rushed work: the deadline moves because the work changed, and the team sees the reasoning in the same place every month.',
+    ),
+    (
+        'How Technology Leaders Preserve Critical Team Knowledge',
+        "I make knowledge shared before it is urgent. The practice that has made transfer reliable in our team is writing knowledge down as code and as playbooks, not as documents that go stale. Our agents run inside bounded playbooks, and every playbook has an evaluation set, a named owner, and an audit log. When someone leaves, the playbook stays, and the next person can run it, read its evaluation set, and see its audit log. Knowledge that lives in one person's head leaves with them. Knowledge that lives in a playbook stays.",
+    ),
+    (
+        'How Customer Teams Re-Engage Stalled Customer Relationships',
+        'I re-engage with one message that names a specific change, its likely cause, and one concrete next step. When a customer goes quiet after an engaged start, I do not send a generic check-in. I look at what changed in their numbers since we last heard from them, and I write about that one change. For retention, the message that works names the specific change, its likely cause, and one concrete next step. The customer can see I am writing about their work, not about my pipeline.',
+    ),
+    (
+        'Balancing Features and Software Maintenance',
+        'The decision I keep coming back to is the incremental refresh we did in October 2026. We removed 4,290 lines of legacy pipeline code, one insight family at a time, each with a named owner, validation checks at ingestion, and lineage from the source record to the entity ID. We did it in small slices instead of one big rewrite.',
+    ),
+    (
+        'How Software Teams Turn Customer Support Patterns Into Lasting Improvements',
+        "If a support pattern repeats over and over, I think of it as a data problem first, not a training problem. The question I have is, if it's the same bad record that keeps coming up, or different records that keep failing in the same way. If the same record keeps coming back, the fix is at the source: a validation check on ingestion, or a mapping that needs fixing. If other records fail similarly, the problem is in the product, a missing check or an invisible lineage. Guidance and training only come after that, because training people to work around a broken check just teaches them to live with the symptom. The lesson is from our incremental refresh work. If an insight family was lagging we would stop, fix the mapping and only proceed once the refresh was clean, rather than moving ahead on stale data. We retired 4,290 lines of legacy pipeline code one family at a time, and the families that lagged were the ones whose mappings needed fixing.",
+    ),
+    (
+        '23 Ways GitHub And GitLab Are Improving Code Management And Software Development Workflows',
+        'The most important improvement is that code review became a gate, not a courtesy. In my work building advertiser analytics and insight systems, a change doesn’t land until it’s been reviewed and validated, just like an agent action doesn’t land until it’s been validated and an audit log sits behind it. GitHub and GitLab made that gate practical. A pull request has the change, the review, the checks that ran, and the decision all in one place. I can trace a production change back to the review that approved it. That traceability has improved our workflows.',
+    ),
+    (
+        '25 Ways Machine Learning Personalizes Operational Responses to Customer Segments',
+        'Machine learning personalizes our operational responses through the audience strategy agent. It runs 24 governed playbooks in production, and each playbook is a bounded response to a segment of advertisers. A playbook runs without separate approval only when it is bounded, has passed a playbook-specific evaluation set, retries are idempotent, every action is validated before it lands, and an audit log is kept. Anything outside a playbook needs human sign-off. The personalization lives in the playbook. A segment gets the response that was evaluated for it, and nothing else.',
+    ),
+    (
+        'Balancing Speed and Quality in Software Releases',
+        'Under pressure, I decide what must be fixed before release by asking what the user will lose if it ships broken, and whether we can see it coming. Detection latency is the metric that matters to me: a problem we find quickly does less damage than one we find after release. Validation at ingestion runs as declarative checks, so a bad record is stopped early, and we watch the failure modes that show up most often — schema drift, skew, and late-arriving data.',
+    ),
+    (
+        'Improving Software Engineering Incident Response',
+        'During a production incident, restoring service comes first, and understanding the cause comes second. I separate the two in the room, and in the notes. For communication, I use a simple rule: state the impact, the workaround, and the next update, and withhold an unconfirmed cause and say so. That keeps the team focused on the fix, and it keeps a guess from becoming the story of what happened.',
+    ),
+    (
+        'Assigning Ownership for Business Data Quality',
+        'The next step is to catch errors where they enter. Validation at ingestion runs as declarative checks, so a bad record is stopped early and the check itself names the problem. We watch the failure modes that show up most often — schema drift, skew, and late-arriving data — and we measure detection latency, because a problem found quickly is a problem that has done less damage.',
+    ),
 ]
 SHOWN = SLIDES[::-1]
 
@@ -510,20 +568,20 @@ class CarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 65 slides since Nov 30, 2026: the six from Sep 30 to Nov 4,
+        # 79 slides since Dec 7, 2026: the six from Sep 30 to Nov 4,
         # then twenty-nine more, placements #7 to #35, eleven more,
         # placements #36 to #46, one more, placement #47, and three more,
         # placements #48 to #50, and three more, placements #51 to #53, and
-        # twelve more, placements #54 to #65. The
-        # counter replaced 46 dots that day.
-        self.assertEqual(65, slides.count())
-        self.assertEqual("1 / 65", self.page.evaluate(COUNT_SHOWN))
+        # twelve more, placements #54 to #65, and fourteen more,
+        # placements #66 to #79. The counter replaced 46 dots that day.
+        self.assertEqual(79, slides.count())
+        self.assertEqual("1 / 79", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#quoteNext")
 
-        self.assertEqual("2 / 65", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 79", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
@@ -583,7 +641,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # headline to its toggle and then to the arrows, never into a
         # slide that is not showing.
         self.assertEqual(
-            [False] + [True] * 64,
+            [False] + [True] * 78,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
         self.page.focus("#quoteCarousel .slide.on .slide-title a")
@@ -600,7 +658,7 @@ class HeadlineFirstTest(BrowserTestCase):
         # The next slide becomes the only reachable one.
         self.page.click("#quoteNext")
         self.assertEqual(
-            [True, False] + [True] * 63,
+            [True, False] + [True] * 77,
             self.page.evaluate("[...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.inert)"),
         )
 
@@ -609,7 +667,7 @@ class HeadlineFirstTest(BrowserTestCase):
         self.page.click("#quoteCarousel .slide.on summary")
         self.assertGreater(self.page.evaluate(TRACK_HEIGHT), closed)
         self.page.click("#quoteNext")
-        self.assertEqual([False] * 65, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
+        self.assertEqual([False] * 79, [s["open"] for s in self.page.evaluate(SLIDE_STATE)])
         self.assertEqual(closed, self.page.evaluate(TRACK_HEIGHT))
         self.page.click("#quotePrev")
         self.assertEqual("Read my quote", self.summary_text())
@@ -653,7 +711,7 @@ class PrintTest(BrowserTestCase):
                 toggle: getComputedStyle(s.querySelector('summary')).display
             }))"""
         )
-        self.assertEqual([{"quote": True, "toggle": "none"}] * 65, printed)
+        self.assertEqual([{"quote": True, "toggle": "none"}] * 79, printed)
         # One after another, not stacked in the carousel's shared cell.
         overlaps = self.page.evaluate(
             """() => { const r = [...document.querySelectorAll('#quoteCarousel .slide')].map(s => s.getBoundingClientRect());
@@ -663,7 +721,7 @@ class PrintTest(BrowserTestCase):
         self.page.evaluate("window.dispatchEvent(new Event('afterprint'))")
         self.page.emulate_media(media="screen")
         self.assertEqual(
-            [True] + [False] * 64,
+            [True] + [False] * 78,
             [s["open"] for s in self.page.evaluate(SLIDE_STATE)],
         )
 

@@ -49,7 +49,7 @@ class MastheadTest(BrowserTestCase):
                 slot: !!el.querySelector('.pub-mark')
             }))"""
         )
-        self.assertEqual(8 + 2 + 65, len(heads))
+        self.assertEqual(8 + 2 + 79, len(heads))
         for head in heads:
             with self.subTest(head=head):
                 self.assertTrue(head["name"] and head["kind"] and head["slot"])
@@ -251,7 +251,21 @@ class MastheadTest(BrowserTestCase):
              "Leveraging Risk: Crypto & Forex Traders Share Their Strategies",
              "Staying Ahead of the Curve: Cybersecurity Regulations and Compliance",
              "Fostering Collaboration in Digital Identity Management: Tips & Resources",
-             "Improving Transit Stop Safety: Recommendations From The Community"][::-1],
+             "Improving Transit Stop Safety: Recommendations From The Community",
+             "CIOs: The AI model you validated is already scheduled to die",
+             "Prioritizing Security Risks in Software Development",
+             "Using Business Metrics Without Creating Bad Incentives",
+             "How Data Teams Avoid Misleading External Data",
+             "How Software Engineering Leaders Reset Troubled Projects",
+             "How Technology Leaders Preserve Critical Team Knowledge",
+             "How Customer Teams Re-Engage Stalled Customer Relationships",
+             "Balancing Features and Software Maintenance",
+             "How Software Teams Turn Customer Support Patterns Into Lasting Improvements",
+             "23 Ways GitHub And GitLab Are Improving Code Management And Software Development Workflows",
+             "25 Ways Machine Learning Personalizes Operational Responses to Customer Segments",
+             "Balancing Speed and Quality in Software Releases",
+             "Improving Software Engineering Incident Response",
+             "Assigning Ownership for Business Data Quality"][::-1],
             column("SELECT title FROM featured"),
         )
 
@@ -450,7 +464,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = self.page.evaluate(CAPTION_GAPS)
-                self.assertEqual(65, len(gaps))
+                self.assertEqual(79, len(gaps))
                 self.assertTrue(all(g >= 8 for g in gaps), gaps)
 
     def test_an_open_quote_never_runs_under_the_controls(self) -> None:
@@ -462,7 +476,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = []
-                for i in range(65):
+                for i in range(79):
                     self.page.evaluate(f"document.getElementById('quoteCarousel').goToSlide({i})")
                     self.page.evaluate("document.querySelector('#quoteCarousel .slide.on details').open = true")
                     gaps.append(self.page.evaluate(OPEN_QUOTE_GAP))

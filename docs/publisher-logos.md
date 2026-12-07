@@ -29,10 +29,10 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
    | Marketplace Risk | `marketplacerisk` | Conference Talks |
    | NICE-TEAS ASIA | `niceteas` | Conference Talks |
    | Label Your Data | `labelyourdata` | Featured In (three slides) |
-   | Informatics Magazine | `informatics` | Featured In (nine slides) |
-   | CTO Sync | `ctosync` | Featured In (eight slides) |
-   | Tech Magazine | `techmagazine` | Featured In (seven slides) |
-   | CIO Grid | `ciogrid` | Featured In (ten slides) |
+   | Informatics Magazine | `informatics` | Featured In (twelve slides) |
+   | CTO Sync | `ctosync` | Featured In (eleven slides) |
+   | Tech Magazine | `techmagazine` | Featured In (ten slides) |
+   | CIO Grid | `ciogrid` | Featured In (eleven slides) |
    | AZ Big Media | `azbigmedia` | Featured In |
    | PRAPI | `prapi` | Featured In |
    | Interview Focus | `interviewfocus` | Featured In (two slides) |
@@ -40,8 +40,10 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
    | Transit Tomorrow | `transittomorrow` | Featured In (five slides) |
    | Grit Daily | `gritdaily` | Featured In |
    | Smartech Daily | `smartechdaily` | Featured In (four slides) |
-   | Customer Relations | `customerrelations` | Featured In (two slides) |
+   | Customer Relations | `customerrelations` | Featured In (three slides) |
    | Semiconductor Magazine | `semiconductormagazine` | Featured In |
+   | InformationWeek | `informationweek` | Featured In |
+   | Freeduhm | `freeduhm` | Featured In |
 
    CTO Sync's logo file is present: `assets/logos/ctosync.svg` is the official file from ctosync.com's site header (black wordmark with a green accent, 175x40 native), added Nov 3, 2026, and its Featured In caption shows it. Do not draw or reproduce one; NICE-TEAS ASIA, below, is the only reproduction on the site. The file carries wide empty canvas either side of its mark, so `style.css` frames it to its artwork; see the exceptions below.
 
@@ -62,7 +64,7 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 ## How logos are sized
 
 - **One logo box per section.** Published Writing reserves 36px, Featured In 40px, Conference Talks 52px (`--logo-box` in `style.css`). Every masthead in a section is that tall, so the dates and titles of cards side by side line up whatever logo each card carries.
-- **Each logo its own height inside the box (`--h`), for equal visual weight.** A long, heavy wordmark is drawn shorter than a compact mark: roughly the equal-area rule, height in proportion to 1 over the square root of the aspect ratio, then checked by eye in both themes. Today: TDWI 30px, AI Loves Data 20px (19px for the dark file), ExchangeWire 21px, eSecurity Planet 27px, Foojay 33px (a compact mark), informatics 30px, CTO Sync 34px (a compact mark), Tech Magazine 28px, Label Your Data 34px, NICE-TEAS 38px, Marketplace Risk 58px light (the file has wide transparent margins, trimmed from layout with negative margins) and 44px dark, CIO Grid 30px, AZ Big Media 27px, PRAPI 36px (a compact mark), Interview Focus 22px, Block Telegraph 31px, Transit Tomorrow 28px, Grit Daily 35px, Smartech Daily 32px, Customer Relations 28px, Semiconductor Magazine 28px.
+- **Each logo its own height inside the box (`--h`), for equal visual weight.** A long, heavy wordmark is drawn shorter than a compact mark: roughly the equal-area rule, height in proportion to 1 over the square root of the aspect ratio, then checked by eye in both themes. Today: TDWI 30px, AI Loves Data 20px (19px for the dark file), ExchangeWire 21px, eSecurity Planet 27px, Foojay 33px (a compact mark), informatics 30px, CTO Sync 34px (a compact mark), Tech Magazine 28px, Label Your Data 34px, NICE-TEAS 38px, Marketplace Risk 58px light (the file has wide transparent margins, trimmed from layout with negative margins) and 44px dark, CIO Grid 30px, AZ Big Media 27px, PRAPI 36px (a compact mark), Interview Focus 22px, Block Telegraph 31px, Transit Tomorrow 28px, Grit Daily 35px, Smartech Daily 32px, Customer Relations 28px, Semiconductor Magazine 28px, InformationWeek 28px, Freeduhm 34px (a compact mark).
 - **Logos are only scaled.** No colour, crop, or filter is applied to any file. The one exception to the file's own framing is Smartech Daily, below: its transparent margin was trimmed, not its artwork.
 - **Dark mode chips.** A logo drawn for light backgrounds sits on a white chip as tall as the section's logo box, with the logo centred, so every chip in a section matches. Logos that carry their own background (the NICE-TEAS tile, marked `noplate`, and the Label Your Data badge) and files made for dark (`for-dark`) take no chip. **Dark plates:** a logo drawn in white or light colours sits on a dark plate (`class="darkplate"`, slate #0f172a, the full logo-box height) in both themes, because it is invisible on a light page and on the white chip. CIO Grid and Block Telegraph take the dark plate.
 
@@ -86,6 +88,10 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 - **PRAPI**'s file is the official SVG from prapi.dev's brand page (`prapi-logo-mark.svg`, 696 bytes), added Nov 20, 2026. It is the full "prapi.dev" wordmark in near-black (#0F0F0F), so it takes the usual white chip in dark mode.
 - **Semiconductor Magazine**'s file is the official header PNG from the publisher's image host (`https://featured-com-images.s3.us-west-1.amazonaws.com/featured-sites/semiconductormagazine.com/sanity/9ow945y9/614155ab0275b01f6de83abfe86d6113649b6d94-600x125.png`, 600x125 native), added Nov 30, 2026, scaled to 403x84 (6 KB), three times its shown height of 28px, per the PNG route above; the artwork is otherwise unchanged. It is drawn for light backgrounds (black text on white), so in dark mode it sits on the usual white chip. First Semiconductor Magazine placement (placement #54).
 - **Customer Relations**' file is the official SVG from the publisher's featured-image host (525x120, 16 KB), added Nov 26, 2026. It is the full wordmark in black (#000000) with a mint-green mark (#4ffbce), so it takes the usual white chip in dark mode.
+
+- **InformationWeek**'s file is the official header SVG from informationweek.com, added Dec 7, 2026. It is the navy wordmark with a red accent, drawn for light backgrounds, so in dark mode it sits on the usual white chip. First InformationWeek placement (via Qwoted).
+- **Freeduhm**'s file is the official circle mark from freeduhm.com's uploads (150x150), added Dec 7, 2026, scaled to 102x102, three times its shown height of 34px. It is a mark only, so the name stays beside it in type, and it takes no chip in dark mode. First Freeduhm placement.
+- **COO Insider** shows its name in the site's own type with no logo file: its site header carries no logo image to take an official file from (checked Dec 7, 2026). First COO Insider placement.
 
 ## Removing one
 
