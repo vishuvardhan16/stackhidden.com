@@ -158,7 +158,7 @@ class QueryConsoleTest(BrowserTestCase):
             }"""
         )
         # TDWI Upside is the oldest article, the last slide.
-        self.assertEqual({"active": 6, "traced": 6, "count": "7"}, state)
+        self.assertEqual({"active": 7, "traced": 7, "count": "8"}, state)
 
     def test_tab_completes_and_otherwise_moves_focus(self) -> None:
         self.page.fill("#sqlInput", "SELECT * FROM wr")

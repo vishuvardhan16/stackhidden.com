@@ -49,7 +49,7 @@ class MastheadTest(BrowserTestCase):
                 slot: !!el.querySelector('.pub-mark')
             }))"""
         )
-        self.assertEqual(8 + 2 + 79, len(heads))
+        self.assertEqual(9 + 2 + 79, len(heads))
         for head in heads:
             with self.subTest(head=head):
                 self.assertTrue(head["name"] and head["kind"] and head["slot"])
@@ -135,10 +135,10 @@ class MastheadTest(BrowserTestCase):
             """() => {
                 const card = document.querySelector('#writing .card');
                 const name = card.querySelector('.pub-name');
-                // The first card is the newest article (CRM Magazine since
+                // The first card is the newest article (DevOps.com since
                 // Nov 26, 2026, when Writing went newest first).
                 return { clip: getComputedStyle(name).clip, width: name.getBoundingClientRect().width,
-                         text: name.textContent.trim() === 'CRM Magazine' && card.textContent.includes('CRM Magazine'),
+                         text: name.textContent.trim() === 'DevOps.com' && card.textContent.includes('DevOps.com'),
                          logo: card.querySelector('.pub-logo').getBoundingClientRect().height };
             }"""
         )
@@ -160,7 +160,7 @@ class MastheadTest(BrowserTestCase):
             m = re.search(r"([A-Z][a-z]+) (\d+)?,? ?(\d{4})", text)
             return (months.index(m.group(1)), int(m.group(2) or 0))
 
-        self.assertEqual(7, len(dates))
+        self.assertEqual(8, len(dates))
         self.assertEqual(sorted(dates, key=key, reverse=True), dates)
 
     def test_closing_links_line_up_across_a_row(self) -> None:
@@ -179,7 +179,7 @@ class MastheadTest(BrowserTestCase):
 
         # Page order: the articles newest first (Nov 26, 2026), then the
         # build log below the carousel.
-        self.assertEqual(["CRM Magazine", "Foojay", "eSecurity Planet", "Platform Engineering", "ExchangeWire", "AI Loves Data", "TDWI Upside", "stackhidden.com"], column("SELECT outlet FROM writing"))
+        self.assertEqual(["DevOps.com", "CRM Magazine", "Foojay", "eSecurity Planet", "Platform Engineering", "ExchangeWire", "AI Loves Data", "TDWI Upside", "stackhidden.com"], column("SELECT outlet FROM writing"))
         # Newest first since Nov 28, 2026, like the carousels.
         self.assertEqual(["NICE-TEAS ASIA 2026", "Marketplace Risk"], column("SELECT venue FROM talks"))
         # Both talks are in the past since the Dec 3, 2026 presentation.
