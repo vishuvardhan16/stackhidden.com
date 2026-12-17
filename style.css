@@ -672,6 +672,7 @@ button.button{border:0;cursor:pointer;font:inherit;font-weight:700}
 .pub-logo[src$="/esecurityplanet.png"]{--h:27px}
 .pub-logo[src$="/foojay.png"]{--h:33px}
 .pub-logo[src$="/crmmagazine.svg"]{--h:36px}
+.pub-logo[src$="/devops.png"]{--h:28px}
 /* A mark-only logo (class .mark) carries no wordmark, so the publisher
    name stays visible beside it: the hiding rule above skips .mark. The
    Platform Engineering diamond is 28px, sized to sit with the name. */

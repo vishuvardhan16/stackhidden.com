@@ -94,7 +94,7 @@
      start of each file's SHA-256), so a fresh page never runs with a
      copy cached from before a deploy. scripts/stamp-assets.py writes
      the versions; tests/test_static.py fails while they are stale. -->
-<link rel="stylesheet" href="style.css?v=919a9238fa">
+<link rel="stylesheet" href="style.css?v=b80f5b165a">
 <!-- Without JavaScript the hero background's still shows at once (with
      it, app.js loads the still after itself; see style.css). No script
      means the dark theme, so these are the dark stills. -->
@@ -219,7 +219,7 @@
     <h2>About</h2>
     <p>I'm a Software Development Engineer at Amazon Advertising, on the Advertising Analytics and Insights team in New York. For four years I have built the systems that turn raw advertising data into the audience insights advertisers plan campaigns with: the Insights Store platform, the ingestion orchestration service behind it, and the Insights API on top. The pipelines run at petabyte scale, and the hard part is trust: every number has to be traceable back to where it came from.</p>
     <p>I design before I build, so the design documents and one-pagers come first. When the team needs something new, I build it end to end, and I stay on call for what I ship. The receipts are on this page: a platform built from scratch, a metadata lookup cut from seconds to milliseconds, an agent program taken from design document to live playbooks.</p>
-    <p>Separate from Amazon, in my own name, I research graph-based lineage reconstruction and anomaly detection. That research became a second body of work: articles on data-layer AI governance in TDWI Upside, ExchangeWire, AI Loves Data, Platform Engineering, eSecurity Planet, Foojay, and CRM Magazine; a talk at Marketplace Risk 2026 in New York on automated data quality; and more than forty expert quotes in trade publications, among them CIO Grid, Informatics Magazine, CTO Sync, and Tech Magazine. It has its own part of this page below.</p>
+    <p>Separate from Amazon, in my own name, I research graph-based lineage reconstruction and anomaly detection. That research became a second body of work: articles on data-layer AI governance in TDWI Upside, ExchangeWire, AI Loves Data, Platform Engineering, eSecurity Planet, Foojay, CRM Magazine, and DevOps.com; a talk at Marketplace Risk 2026 in New York on automated data quality; and more than forty expert quotes in trade publications, among them CIO Grid, Informatics Magazine, CTO Sync, and Tech Magazine. It has its own part of this page below.</p>
     <p>Before Amazon I shipped machine learning projects at TA Digital and interned at Uptycs. I hold a Master's in Data Science from the University at Buffalo and a Bachelor's in Computer Science from GITAM. On the side I build tools of my own; the latest is LedgerLens, an agent that watches payment data for anomalies.</p>
   </section>
 
@@ -618,7 +618,7 @@
          readers and is hidden only visually once a logo is present.
          docs/publisher-logos.md has the details. -->
 <section id="writing">
-    <h2>Published Writing <span class="section-count">7</span></h2>
+    <h2>Published Writing <span class="section-count">8</span></h2>
     <!-- Published Writing is a carousel like Featured In (Nov 20, 2026,
          at the owner's request): one article per slide, auto-advancing
          every 5 seconds, with a counter and arrows; app.js runs both
@@ -628,6 +628,17 @@
     <div class="carousel" id="writingCarousel">
       <div class="carousel-stage">
       <div class="carousel-track">
+      <article class="card pub-card slide">
+        <div class="pub-head">
+          <span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/devops.png" alt="" width="85" height="28" loading="lazy" decoding="async"></span>
+          <p class="pub-name">DevOps.com</p>
+          <span class="pub-kind">Article</span>
+        </div>
+        <p class="meta pub-date">December 16, 2026</p>
+        <h3>Treat Playbooks Like Code: Versioning and CI for Production Agents</h3>
+        <p>An AI agent playbook is production code. Version it, review it, gate it in CI, and keep the revert button warm.</p>
+        <p><a href="https://devops.com/treat-playbooks-like-code-versioning-and-ci-for-production-agents" target="_blank" rel="noopener">Read the article at DevOps.com</a></p>
+      </article>
       <article class="card pub-card slide">
         <div class="pub-head">
           <span class="pub-mark"><img class="pub-logo" src="assets/logos/crmmagazine.svg" alt="" width="62" height="36" loading="lazy" decoding="async"></span>
@@ -718,7 +729,7 @@
            slide shows. -->
       <div class="carousel-controls">
         <button type="button" class="carousel-btn carousel-play" id="writingPlay" aria-label="Pause the articles"><svg class="icon-pause" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.6v8.8L12.3 8z"/></svg></button>
-        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Article </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">7</span></p>
+        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Article </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">8</span></p>
         <span class="carousel-meter" aria-hidden="true"><span class="carousel-meter-fill"></span></span>
         <div class="carousel-arrows">
           <button type="button" class="carousel-btn" id="writingPrev" aria-label="Previous article"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>

@@ -72,16 +72,16 @@ class WritingCarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 7 slides: the four November articles and the three
+        # 8 slides: the December article, the four November articles and the three
         # July-August articles, newest first.
-        self.assertEqual(7, slides.count())
-        self.assertEqual("1 / 7", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual(8, slides.count())
+        self.assertEqual("1 / 8", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#writingNext")
 
-        self.assertEqual("2 / 7", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 8", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
