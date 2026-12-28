@@ -49,6 +49,10 @@ SLIDES = [
         "Treat Playbooks Like Code: Versioning and CI for Production Agents",
         "https://devops.com/treat-playbooks-like-code-versioning-and-ci-for-production-agents",
     ),
+    (
+        "The Test Oracle Went Missing",
+        "https://www.stickyminds.com/article/test-oracle-went-missing",
+    ),
 ]
 SHOWN = SLIDES[::-1]
 
@@ -76,16 +80,16 @@ class WritingCarouselTest(BrowserTestCase):
 
         slides = carousel.locator(".slide")
 
-        # 8 slides: the December article, the four November articles and the three
-        # July-August articles, newest first.
-        self.assertEqual(8, slides.count())
-        self.assertEqual("1 / 8", self.page.evaluate(COUNT_SHOWN))
+        # 9 slides: the two December articles, the four November articles and
+        # the three July-August articles, newest first.
+        self.assertEqual(9, slides.count())
+        self.assertEqual("1 / 9", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(0).get_attribute("class") or "")
         self.assertEqual("false", slides.nth(0).get_attribute("aria-hidden"))
 
         self.page.click("#writingNext")
 
-        self.assertEqual("2 / 8", self.page.evaluate(COUNT_SHOWN))
+        self.assertEqual("2 / 9", self.page.evaluate(COUNT_SHOWN))
         self.assertIn("on", slides.nth(1).get_attribute("class") or "")
         self.assertNotIn("on", (slides.nth(0).get_attribute("class") or "").split())
         self.assertEqual("false", slides.nth(1).get_attribute("aria-hidden"))
@@ -95,7 +99,7 @@ class WritingCarouselTest(BrowserTestCase):
         slides = self.page.evaluate(SLIDE_STATE)
         self.assertEqual([title for title, _ in SHOWN], [s["title"] for s in slides])
         self.assertEqual(
-            ["December 16, 2026", "November 20, 2026", "November 19, 2026", "November 9, 2026", "November 9, 2026",
+            ["December 21, 2026", "December 16, 2026", "November 20, 2026", "November 19, 2026", "November 9, 2026", "November 9, 2026",
              "August 27, 2026", "August 25, 2026", "July 8, 2026"],
             [s["date"] for s in slides],
         )
@@ -115,7 +119,7 @@ class WritingCarouselTest(BrowserTestCase):
         # slide's link to the arrows, never into a slide that is not
         # showing.
         self.assertEqual(
-            [False, True, True, True, True, True, True, True],
+            [False, True, True, True, True, True, True, True, True],
             self.page.evaluate("[...document.querySelectorAll('#writingCarousel .slide')].map(s => s.inert)"),
         )
         self.page.focus("#writingCarousel .slide.on p:last-child a")
@@ -128,7 +132,7 @@ class WritingCarouselTest(BrowserTestCase):
         # The next slide becomes the only reachable one.
         self.page.click("#writingNext")
         self.assertEqual(
-            [True, False, True, True, True, True, True, True],
+            [True, False, True, True, True, True, True, True, True],
             self.page.evaluate("[...document.querySelectorAll('#writingCarousel .slide')].map(s => s.inert)"),
         )
 

@@ -49,7 +49,7 @@ class MastheadTest(BrowserTestCase):
                 slot: !!el.querySelector('.pub-mark')
             }))"""
         )
-        self.assertEqual(9 + 2 + 79, len(heads))
+        self.assertEqual(10 + 2 + 104, len(heads))
         for head in heads:
             with self.subTest(head=head):
                 self.assertTrue(head["name"] and head["kind"] and head["slot"])
@@ -135,10 +135,10 @@ class MastheadTest(BrowserTestCase):
             """() => {
                 const card = document.querySelector('#writing .card');
                 const name = card.querySelector('.pub-name');
-                // The first card is the newest article (DevOps.com since
+                // The first card is the newest article (StickyMinds since
                 // Nov 26, 2026, when Writing went newest first).
                 return { clip: getComputedStyle(name).clip, width: name.getBoundingClientRect().width,
-                         text: name.textContent.trim() === 'DevOps.com' && card.textContent.includes('DevOps.com'),
+                         text: name.textContent.trim() === 'StickyMinds' && card.textContent.includes('StickyMinds'),
                          logo: card.querySelector('.pub-logo').getBoundingClientRect().height };
             }"""
         )
@@ -160,7 +160,7 @@ class MastheadTest(BrowserTestCase):
             m = re.search(r"([A-Z][a-z]+) (\d+)?,? ?(\d{4})", text)
             return (months.index(m.group(1)), int(m.group(2) or 0))
 
-        self.assertEqual(8, len(dates))
+        self.assertEqual(9, len(dates))
         self.assertEqual(sorted(dates, key=key, reverse=True), dates)
 
     def test_closing_links_line_up_across_a_row(self) -> None:
@@ -179,7 +179,7 @@ class MastheadTest(BrowserTestCase):
 
         # Page order: the articles newest first (Nov 26, 2026), then the
         # build log below the carousel.
-        self.assertEqual(["DevOps.com", "CRM Magazine", "Foojay", "eSecurity Planet", "Platform Engineering", "ExchangeWire", "AI Loves Data", "TDWI Upside", "stackhidden.com"], column("SELECT outlet FROM writing"))
+        self.assertEqual(["StickyMinds", "DevOps.com", "CRM Magazine", "Foojay", "eSecurity Planet", "Platform Engineering", "ExchangeWire", "AI Loves Data", "TDWI Upside", "stackhidden.com"], column("SELECT outlet FROM writing"))
         # Newest first since Nov 28, 2026, like the carousels.
         self.assertEqual(["NICE-TEAS ASIA 2026", "Marketplace Risk"], column("SELECT venue FROM talks"))
         # Both talks are in the past since the Dec 3, 2026 presentation.
@@ -265,7 +265,32 @@ class MastheadTest(BrowserTestCase):
              "25 Ways Machine Learning Personalizes Operational Responses to Customer Segments",
              "Balancing Speed and Quality in Software Releases",
              "Improving Software Engineering Incident Response",
-             "Assigning Ownership for Business Data Quality"][::-1],
+             "Assigning Ownership for Business Data Quality",
+             "Your On-Call Schedule Looks Fair. Is the Workload?",
+             "How Data Teams Validate Artificial Intelligence Insights",
+             "How Software Teams Build Skills Without Losing Delivery Momentum",
+             "How Technology Leaders Keep Teams Aligned Through Change",
+             "How Software Teams Turn Customer Feedback Into Better Decisions",
+             "8 Questions High School Grads Should Ask Interviewers—and Why Asking Questions Matters",
+             "How IT Leaders Keep Critical Business Processes Running During Disruption",
+             "How Analytics Teams Preserve Critical Business Knowledge",
+             "How Software Engineering Leaders Balance Security and Delivery",
+             "User-Driven Software: Expert Methods to Prioritize Feature Requests",
+             "How Software Teams Manage Outside Dependencies Without Losing Momentum",
+             "How Software Teams Keep Growing Products Coherent",
+             "How Engineering Teams Turn Service Disruptions Into Better Practices",
+             "How Data Teams Prove Analytics Work Is Making a Difference",
+             "How IT Teams Protect Quality While Delivering at Speed",
+             "25+ Ways Websites Can Prepare for AI Shopping Agents",
+             "How CIOs Make Sound Technology Decisions With Incomplete Information",
+             "How Engineering Leaders Build Trust Around Uncertain Delivery Plans",
+             "How Data Teams Make Analytics Priorities Clear",
+             "How Software Teams Give Better Feedback Without Slowing Delivery",
+             "How to Push Back Without Becoming the Team’s Roadblock",
+             "The Ethics of Web3: Exploring the Potential Downsides",
+             "Cloud Cost Management: Techniques for Multi-Departmental Governance",
+             "Digital Identity Management: Expert Advice for Getting Started",
+             "How leaders turn team mistakes into lasting improvements"][::-1],
             column("SELECT title FROM featured"),
         )
 
@@ -464,7 +489,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = self.page.evaluate(CAPTION_GAPS)
-                self.assertEqual(79, len(gaps))
+                self.assertEqual(104, len(gaps))
                 self.assertTrue(all(g >= 8 for g in gaps), gaps)
 
     def test_an_open_quote_never_runs_under_the_controls(self) -> None:
@@ -476,7 +501,7 @@ class CarouselFitTest(BrowserTestCase):
                 self.page.set_viewport_size({"width": width, "height": height})
                 self.reload_page()
                 gaps = []
-                for i in range(79):
+                for i in range(104):
                     self.page.evaluate(f"document.getElementById('quoteCarousel').goToSlide({i})")
                     self.page.evaluate("document.querySelector('#quoteCarousel .slide.on details').open = true")
                     gaps.append(self.page.evaluate(OPEN_QUOTE_GAP))
