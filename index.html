@@ -94,7 +94,7 @@
      start of each file's SHA-256), so a fresh page never runs with a
      copy cached from before a deploy. scripts/stamp-assets.py writes
      the versions; tests/test_static.py fails while they are stale. -->
-<link rel="stylesheet" href="style.css?v=b80f5b165a">
+<link rel="stylesheet" href="style.css?v=3c5c9cbdc4">
 <!-- Without JavaScript the hero background's still shows at once (with
      it, app.js loads the still after itself; see style.css). No script
      means the dark theme, so these are the dark stills. -->
@@ -219,7 +219,7 @@
     <h2>About</h2>
     <p>I'm a Software Development Engineer at Amazon Advertising, on the Advertising Analytics and Insights team in New York. For four years I have built the systems that turn raw advertising data into the audience insights advertisers plan campaigns with: the Insights Store platform, the ingestion orchestration service behind it, and the Insights API on top. The pipelines run at petabyte scale, and the hard part is trust: every number has to be traceable back to where it came from.</p>
     <p>I design before I build, so the design documents and one-pagers come first. When the team needs something new, I build it end to end, and I stay on call for what I ship. The receipts are on this page: a platform built from scratch, a metadata lookup cut from seconds to milliseconds, an agent program taken from design document to live playbooks.</p>
-    <p>Separate from Amazon, in my own name, I research graph-based lineage reconstruction and anomaly detection. That research became a second body of work: articles on data-layer AI governance in TDWI Upside, ExchangeWire, AI Loves Data, Platform Engineering, eSecurity Planet, Foojay, CRM Magazine, and DevOps.com; a talk at Marketplace Risk 2026 in New York on automated data quality; and more than forty expert quotes in trade publications, among them CIO Grid, Informatics Magazine, CTO Sync, and Tech Magazine. It has its own part of this page below.</p>
+    <p>Separate from Amazon, in my own name, I research graph-based lineage reconstruction and anomaly detection. That research became a second body of work: articles on data-layer AI governance in TDWI Upside, ExchangeWire, AI Loves Data, Platform Engineering, eSecurity Planet, Foojay, CRM Magazine, DevOps.com, and StickyMinds; a talk at Marketplace Risk 2026 in New York on automated data quality; and more than a hundred expert quotes in trade publications, among them CIO Grid, Informatics Magazine, CTO Sync, and Tech Magazine. It has its own part of this page below.</p>
     <p>Before Amazon I shipped machine learning projects at TA Digital and interned at Uptycs. I hold a Master's in Data Science from the University at Buffalo and a Bachelor's in Computer Science from GITAM. On the side I build tools of my own; the latest is LedgerLens, an agent that watches payment data for anomalies.</p>
   </section>
 
@@ -618,7 +618,7 @@
          readers and is hidden only visually once a logo is present.
          docs/publisher-logos.md has the details. -->
 <section id="writing">
-    <h2>Published Writing <span class="section-count">8</span></h2>
+    <h2>Published Writing <span class="section-count">9</span></h2>
     <!-- Published Writing is a carousel like Featured In (Nov 20, 2026,
          at the owner's request): one article per slide, auto-advancing
          every 5 seconds, with a counter and arrows; app.js runs both
@@ -628,6 +628,17 @@
     <div class="carousel" id="writingCarousel">
       <div class="carousel-stage">
       <div class="carousel-track">
+      <article class="card pub-card slide">
+        <div class="pub-head">
+          <span class="pub-mark"><img class="pub-logo" src="assets/logos/stickyminds.svg" alt="" width="141" height="24" loading="lazy" decoding="async"></span>
+          <p class="pub-name">StickyMinds</p>
+          <span class="pub-kind">Article</span>
+        </div>
+        <p class="meta pub-date">December 21, 2026</p>
+        <h3>The Test Oracle Went Missing</h3>
+        <p>Exact-match assertions fail when an AI agent's wording changes every run. Pin the facts a case must contain, run the full evaluation set before release, and let a failure hold the ship.</p>
+        <p><a href="https://www.stickyminds.com/article/test-oracle-went-missing" target="_blank" rel="noopener">Read the article at StickyMinds</a></p>
+      </article>
       <article class="card pub-card slide">
         <div class="pub-head">
           <span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/devops.png" alt="" width="85" height="28" loading="lazy" decoding="async"></span>
@@ -729,7 +740,7 @@
            slide shows. -->
       <div class="carousel-controls">
         <button type="button" class="carousel-btn carousel-play" id="writingPlay" aria-label="Pause the articles"><svg class="icon-pause" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.6v8.8L12.3 8z"/></svg></button>
-        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Article </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">8</span></p>
+        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Article </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">9</span></p>
         <span class="carousel-meter" aria-hidden="true"><span class="carousel-meter-fill"></span></span>
         <div class="carousel-arrows">
           <button type="button" class="carousel-btn" id="writingPrev" aria-label="Previous article"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>
@@ -753,7 +764,7 @@
 
     <!-- Featured in: named expert quotes. Short excerpts only, always attributed and linked to the source article. -->
 <section id="featured" class="panel">
-    <h2>Featured In <span class="section-count">79</span></h2>
+    <h2>Featured In <span class="section-count">104</span></h2>
     <!-- Featured quotes in an auto-advancing carousel (5 seconds per
          slide, app.js), one slide per published quote: the six from
          Sep 30 to Nov 4, 2026 (Label Your Data, Informatics Magazine,
@@ -772,7 +783,11 @@
          Smartech Daily, and Transit Tomorrow, and fourteen more added
          Dec 7, 2026, placements #66 to #79: InformationWeek, CTO Sync,
          Informatics Magazine, CIO Grid, Customer Relations, Tech
-         Magazine, Freeduhm, and COO Insider.
+         Magazine, Freeduhm, and COO Insider, and twenty-four more added
+         Dec 22, 2026, placements #80 to #103: Dice, Informatics
+         Magazine, Tech Magazine, CIO Grid, CTO Sync, Interview Focus,
+         TechBullion, Best AISO, Block Telegraph, and Smartech Daily, and
+         one more added Dec 28, 2026, placement #104: AZ Big Media.
 
          Newest first (Nov 26, 2026, at the owner's request): a visitor
          opens on the latest quote, and a new one goes at the top. Quotes
@@ -787,7 +802,7 @@
          as expanded or collapsed, and works with JavaScript off. Each
          quote is the text as published, word for word, spelling
          included ("favour", "prioritise"); tests/test_carousel.py pins
-         all seventy-nine. An open quote holds its slide: the carousel does not
+         all one hundred and four. An open quote holds its slide: the carousel does not
          advance away from someone reading it.
 
          Credit sits on the slide it belongs to (Nov 6, 2026, at the
@@ -804,6 +819,281 @@
     <div class="carousel" id="quoteCarousel">
       <div class="carousel-stage">
       <div class="carousel-track">
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/azbigmedia.png" alt="" width="141" height="27" loading="lazy" decoding="async"></span><p class="pub-name">AZ Big Media</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 26, 2026</p>
+            <h3 class="slide-title"><a href="https://azbigmedia.com/business/how-leaders-turn-team-mistakes-into-lasting-improvements/" target="_blank" rel="noopener">How leaders turn team mistakes into lasting improvements</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://azbigmedia.com/business/how-leaders-turn-team-mistakes-into-lasting-improvements/"><p>I work as a software engineer, and on my team accountability starts before anything goes wrong. Every insight family we migrate has a named owner, validation checks at ingestion, and lineage from the source record to the entity ID. When a bad record gets through, the owner is already known, so the conversation does not start with who did it.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/smartechdaily.png" alt="" width="131" height="32" loading="lazy" decoding="async"></span><p class="pub-name">Smartech Daily</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 21, 2026</p>
+            <h3 class="slide-title"><a href="https://smartechdaily.com/digital-identity-management-getting-started/" target="_blank" rel="noopener">Digital Identity Management: Expert Advice for Getting Started</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://smartechdaily.com/digital-identity-management-getting-started/"><p>The most important first step is to decide what an identity is in your system before you buy anything. A company starting with digital identity management should begin with one question: which record is the source of truth for a person or an entity, and how do you prove a new record belongs to it? I do this work every day in a different form. Our discovery and account-mapping work ties source records to Salesforce and entity IDs, and the mapping only counts when it is validated and carries its lineage. Identity is the same problem. If you cannot say which record is the person, no tool will fix it for you. Start with one identity source and one decision. Map the records that claim to be the same person or entity, validate the mapping at ingestion, and keep an audit trail of every match and every change. Validation at ingestion is the check that matters: a bad match caught at the door costs nothing, and a bad match that reaches a decision costs trust. Each match should carry its provenance, so anyone can trace how it was produced and what was included and excluded. Do not try to govern every identity at once. Pick the one that carries the most risk, give it a named owner, and judge the mapping within 90 days. The same rule applies here. Verify identity where it enters, confirm it where it is used, and log everything in between. The tool comes second. The first step is a single validated source of truth that the whole company can check.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/smartechdaily.png" alt="" width="131" height="32" loading="lazy" decoding="async"></span><p class="pub-name">Smartech Daily</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 21, 2026</p>
+            <h3 class="slide-title"><a href="https://smartechdaily.com/cloud-cost-management-across-departments/" target="_blank" rel="noopener">Cloud Cost Management: Techniques for Multi-Departmental Governance</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://smartechdaily.com/cloud-cost-management-across-departments/"><p>I govern cloud cost the way I govern platform health: as system rent. Every team gets a fixed share of capacity set aside before feature planning begins, and the cost of that share is visible to the team that spends it. Cost stops being an abstract finance number and becomes a line in the team&#x27;s own plan. When a team can see what its work costs, it makes better choices about what to run. The technique I use is a monthly cost review with the same shape as our roadmap review. Every item restates its case in three lines: what it changes, who it affects, and what comes next, and the cost of running it is part of the case. An item that cannot state its cost does not move forward until it can. We rank the remaining work by its cost of delay, so the work with the highest cost of delay goes first and the rest waits. That keeps the conversation about value, not about cutting for its own sake. The framework that made the biggest difference was tying cost to a weekly decision with a named owner. Each insight family has an owner who sees its cost and its quality numbers together: validation at ingestion, detection latency, and the share of insights that passed validation. When a family costs more than its decision is worth, the owner can see it in the same place as the quality numbers, and the fix is concrete: retire the legacy pipeline code behind it, as we did with 4,290 lines in our incremental refresh work, or move the family to incremental refresh so it only pays for what changed. Cost governance works when the person who spends the money is the person who sees the number, every week.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/blocktelegraph.svg" alt="" width="128" height="31" loading="lazy" decoding="async"></span><p class="pub-name">Block Telegraph</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 21, 2026</p>
+            <h3 class="slide-title"><a href="https://blocktelegraph.io/web3-ethics-privacy-risks/" target="_blank" rel="noopener">The Ethics of Web3: Exploring the Potential Downsides</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://blocktelegraph.io/web3-ethics-privacy-risks/"><p>My concern about Web3 is not the technology. It is the gap between what a figure claims and what anyone can check. A Web3 business earns trust by publishing how each figure was produced: what was included, what was excluded, and why. When that record is missing, the number is a claim, not evidence, and the people who rely on it have no way to test it. That is the ethical problem. A system that moves value on numbers nobody can audit concentrates power in the people who produce the numbers. The same rule applies to any data system. I prove compliance through pipeline checks written as code, backed by a lineage record an auditor can trace. A check that lives in code cannot be rewritten after the fact, and a lineage record shows where every figure came from. Web3 was supposed to make that kind of proof easier, because the record is shared. In practice, the record is often incomplete: the figure is on chain, but the decision about what went into it is not. The unintended consequence I worry about is a system that looks transparent and is not, because the part that matters is the part nobody published. The fix is boring and it works. Publish the method with the number. Keep an audit trail of every change. Validate at ingestion, so a bad record fails at the door instead of corrupting what follows. Give the figure a named owner who can answer for it. None of that requires new technology. It requires treating provenance as part of the product, not as a document written afterwards. The ethical question is not whether Web3 is good or bad. It is whether the people affected by a number can check it, and right now, too often, they cannot.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"></span><p class="pub-name">Dice</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 16, 2026</p>
+            <h3 class="slide-title"><a href="https://www.dice.com/career-advice/how-to-push-back-without-becoming-the-teams-roadblock" target="_blank" rel="noopener">How to Push Back Without Becoming the Team’s Roadblock</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://www.dice.com/career-advice/how-to-push-back-without-becoming-the-teams-roadblock"><p>The pilot either proves the approach on real data or fails small, in private, where a failure is cheap.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/techmagazine.png" alt="" width="134" height="28" loading="lazy" decoding="async"></span><p class="pub-name">Tech Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 16, 2026</p>
+            <h3 class="slide-title"><a href="https://techmagazine.io/qa/how-software-teams-give-better-feedback-without-slowing-delivery/" target="_blank" rel="noopener">How Software Teams Give Better Feedback Without Slowing Delivery</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techmagazine.io/qa/how-software-teams-give-better-feedback-without-slowing-delivery/"><p>I review a change against written checks first. Every change runs through the same declarative checks at ingestion, and I keep a versioned set of planted defects: duplicates, broken joins, out-of-range values, records that should never pass validation. A reviewer points at a check result, which keeps the discussion on what failed, and the change moves as soon as the checks pass. The habit that keeps review from becoming a queue is a named owner on every check. Each insight family has a named owner, so a failing check goes straight to the person who can fix it. Nobody waits on a meeting to learn a change broke something. We migrated families one at a time, each with its own owner and validation, which kept the review load light while the legacy pipeline came down. That work removed 4,290 lines of legacy code. The metadata lookup went from about 3.7 seconds to about 200 milliseconds. Detection latency is the number I watch. A bad record caught at ingestion costs minutes. The same record caught downstream costs a release. I also keep golden datasets with lineage from the source record to the entity ID, so a reviewer can trace a bad value back to where it entered. When the checks are written down and the owner is named, feedback is specific and the work keeps moving.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 15, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/how-data-teams-make-analytics-priorities-clear/" target="_blank" rel="noopener">How Data Teams Make Analytics Priorities Clear</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/how-data-teams-make-analytics-priorities-clear/"><p>When every group calls its analysis urgent, urgency stops being information. I prioritize by cost of delay, stated out loud. Each request has to restate its case in three lines: who it serves, what changes for them, and what waiting costs. The one with the dated cost of waiting goes first. That is the rule in our monthly roadmap review, and it is how I decide what the team works on next. The lesson is that urgency alone is not a case. A request without a named decision and a date can take a full cycle and change nothing, so now nothing gets prioritized without both: a named owner and a date. I judge an AI pilot the same way. It survives when it is tied to a weekly decision with a data contract and a named owner, judged within 90 days. I hold a fixed share of each cycle for platform health, treated as system rent and reserved before feature planning begins, so the urgent never quietly eats the work that keeps the pipelines trustworthy. And I publish the numbers as estimates, with their provenance attached. I wrote about this for ExchangeWire: show what is observed, what is estimated, and what the cost of doing nothing would have been. When a group can see why its request waits and what waiting costs, it can argue with the tradeoff instead of guessing at it.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 15, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/how-engineering-leaders-build-trust-around-uncertain-delivery-plans/" target="_blank" rel="noopener">How Engineering Leaders Build Trust Around Uncertain Delivery Plans</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/how-engineering-leaders-build-trust-around-uncertain-delivery-plans/"><p>I commit to a plan with the uncertainty written into it. Every item on our roadmap restates its case in three lines: who it serves, what changes for them, and what it costs to delay. When details are still unknown, I give the estimate as a range with the reason for the spread, and I say plainly what would narrow it. Stakeholders trust a plan more when they can see where it is soft and what would firm it up. One framing that changed a decision for us: when we moved insight families to incremental refresh, I did not promise a date for the whole migration. I committed to one family at a time, each with a named owner, validation checks at ingestion, and lineage from the source record to the entity ID. That work removed 4,290 lines of legacy pipeline code, and the first family proved the pattern before we promised the rest. The conversation shifted from arguing over a date to deciding which family went next, ranked by exposure, then external deadlines, then change tax. I also protect a fixed slice of capacity for platform health before feature planning starts, so a changing estimate does not quietly eat the work that keeps the system reliable.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 15, 2026</p>
+            <h3 class="slide-title"><a href="https://ciogrid.com/qa/how-cios-make-sound-technology-decisions-with-incomplete-information/" target="_blank" rel="noopener">How CIOs Make Sound Technology Decisions With Incomplete Information</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ciogrid.com/qa/how-cios-make-sound-technology-decisions-with-incomplete-information/"><p>When a decision cannot wait, I rank it by cost of delay, stated out loud. Every item in our monthly roadmap review restates its case in three lines: who it serves, what changes for them, and what waiting costs. The one with the dated cost of waiting goes first. That keeps the decision tied to the work and to a date, and it gives us a way to move when the information is incomplete. I keep the decision small. A new source or a new pilot starts on one weekly decision with a named owner, and it is judged within 90 days against a data contract. If it proves itself on that one decision, it earns a bigger one. If it does not, we stop it without having bet the quarter on it. The practice that helps most is naming the owner and the date before we start. A request without a named decision and a date can take a full cycle and change nothing, so nothing gets prioritized without both. We are also honest about what we know. We publish numbers as estimates, with their provenance attached, showing what is observed, what is estimated, and what the cost of doing nothing would be. That way a decision made with incomplete information is still one the team can check later.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"></span><p class="pub-name">Best AISO</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 15, 2026</p>
+            <h3 class="slide-title"><a href="https://bestaiso.com/prepare-for-ai-shopping-agents" target="_blank" rel="noopener">25+ Ways Websites Can Prepare for AI Shopping Agents</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://bestaiso.com/prepare-for-ai-shopping-agents"><p>An agent that browses, compares, and buys on behalf of a user is an API client, and a site should treat it as one. A person reads a page and makes sense of it. An agent calls your endpoints, and it does so at a volume and a speed no human reaches. Authenticate it, rate-limit it, and give it structured data for price, availability, and terms. When the structured data is wrong, the agent buys the wrong thing, and it can do that many times before anyone notices. Assume the agent will call you twice. Retries happen, and an agent that is unsure whether its first call landed will try again. Make the purchase call idempotent so the second attempt cannot create a second order, and validate every action before it lands. In our work an agent runs 24 governed playbooks in production, each bounded, each with its own evaluation set, and nothing acts without passing its checks. Every action is logged, so a bad outcome can be traced back to the record it came from. The record behind the purchase matters as much as the call itself. We validate records at ingestion with declarative checks for schema drift, skew, and late-arriving data, and we watch detection latency, how fast a bad record is caught. A bad record caught at ingestion is a failed check. A bad record caught after an agent acted on it is an incident. An agent is an API client, so defend it like one.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 14, 2026</p>
+            <h3 class="slide-title"><a href="https://ciogrid.com/qa/how-it-teams-protect-quality-while-delivering-at-speed/" target="_blank" rel="noopener">How IT Teams Protect Quality While Delivering at Speed</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ciogrid.com/qa/how-it-teams-protect-quality-while-delivering-at-speed/"><p>We protect a fixed slice of capacity for platform health before feature planning starts. I call that slice system rent. Urgent deadlines still get their dates, but they do not get to spend the slice. That is the habit that keeps speed and quality together over time. When the protected slice disappears, quality is the first thing to go, and it goes quietly. The October 2026 refresh is what that slice paid for. We removed 4,290 lines of legacy pipeline code, one insight family at a time, each with a named owner, validation checks at ingestion, and lineage from the source record to the entity ID. The work shipped on its own dates, and the pipelines got simpler underneath it. I know the balance is holding when the protected slice stays protected and the legacy code keeps shrinking.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 14, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/how-data-teams-prove-analytics-work-is-making-a-difference/" target="_blank" rel="noopener">How Data Teams Prove Analytics Work Is Making a Difference</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/how-data-teams-prove-analytics-work-is-making-a-difference/"><p>I define success by whether the work is actually used after delivery. Retention on my team is decided by actual use, written down with an owner. If an insight family is not being used, we do not keep it because it shipped. The owner checks who uses it and what it changed for them, and that check is part of the work itself. The lesson that changed how I define success came from treating our numbers as estimates with provenance. Some of our conversions are observed and some arrive later through delayed postbacks, so we publish them as estimates and say where each number came from. A project counts as a success when the people it serves keep using it and can trace the number back to its source.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 14, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/how-engineering-teams-turn-service-disruptions-into-better-practices/" target="_blank" rel="noopener">How Engineering Teams Turn Service Disruptions Into Better Practices</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/how-engineering-teams-turn-service-disruptions-into-better-practices/"><p>When a disruption hits our customers, I state the impact, the workaround, and the next update time, and I say plainly when the cause is still unconfirmed. The review starts from the same place. We trace the bad record through its lineage and ask what check should have caught it. That keeps the conversation on the pipeline, and the person who owned the work is the one who adds the check. The change that made us better prepared was treating detection speed as the metric that matters. A check at ingestion that catches a bad record in minutes is worth more than a review that finds it days later. Every insight family we run has a named owner and validation checks at ingestion, so when something slips through, we know whose check to fix and the fix lands before the next incident.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/techmagazine.png" alt="" width="134" height="28" loading="lazy" decoding="async"></span><p class="pub-name">Tech Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 14, 2026</p>
+            <h3 class="slide-title"><a href="https://techmagazine.io/qa/how-software-teams-keep-growing-products-coherent/" target="_blank" rel="noopener">How Software Teams Keep Growing Products Coherent</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techmagazine.io/qa/how-software-teams-keep-growing-products-coherent/"><p>Every change on my team has to restate its case in three lines: who it serves, what changes for them, and what it costs to delay. We rank by cost of delay. That is the practice that keeps a growing product coherent. An experiment still gets to run, but it has to say who it serves and what delay costs, in the same three lines as everything else. The other half is the playbook rule. Work runs without separate approval only when it is bounded, has passed its own evaluation set, its retries are idempotent, every action is validated before it lands, and an audit log is kept. Anything outside those bounds needs a human sign-off. That is how we keep learning without letting one experiment pull the product in a direction no one agreed to.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/techmagazine.png" alt="" width="134" height="28" loading="lazy" decoding="async"></span><p class="pub-name">Tech Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 9, 2026</p>
+            <h3 class="slide-title"><a href="https://techmagazine.io/qa/how-software-teams-manage-outside-dependencies-without-losing-momentum/" target="_blank" rel="noopener">How Software Teams Manage Outside Dependencies Without Losing Momentum</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techmagazine.io/qa/how-software-teams-manage-outside-dependencies-without-losing-momentum/"><p>The lesson from our worst dependency problem is to plan around the boundary. We depended on a metadata lookup that took about 3.7 seconds, and every insight that needed it waited. The fix brought it to about 200 milliseconds, but the planning lesson lasted longer: I no longer plan as if an outside service will be fast, or on time. I plan as if it will be slow, and late. In practice that means small slices and validation at the boundary. We moved insight families one at a time, each with a named owner and validation checks at ingestion, so a delay in one dependency never became a delay in the whole delivery. Each slice proved the new path was sound before we moved to the next one. What changed in how we manage expectations is that commitments now name the dependency. A date that depends on an outside service says so, and it says what happens if the service slips. The commitment is honest about what we control and what we do not, and stakeholders would rather hear that up front than find out at the deadline.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"></span><p class="pub-name">TechBullion</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 8, 2026</p>
+            <h3 class="slide-title"><a href="https://techbullion.com/user-driven-software-expert-methods-to-prioritize-feature-requests/" target="_blank" rel="noopener">User-Driven Software: Expert Methods to Prioritize Feature Requests</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techbullion.com/user-driven-software-expert-methods-to-prioritize-feature-requests/"><p>The method I rely on is a monthly review where every feature request has to earn its place in three lines: who it serves, what changes for them, and what it costs to wait one quarter. A request that cannot answer the third line does not get argued. It drops down the list on its own, and that takes most of the emotion out of the conversation. Requests arrive as features, but the honest unit is an outcome: a launch that cannot happen, a workflow that stays manual, a deadline that does not move. The impact on the people who use our systems was that the argument moved from who asked loudest to what the evidence says. When an insight family lags, the request that fixes it is easy to defend, because the cost of delay is a refresh advertisers are actually waiting on. Items tied to a date or a dependency outside our control hold their place. Everything else competes on customer impact, and impact has to be argued from evidence. My tip for managing expectations is to answer with a condition. When I turn a request down, I say what would change the answer: a date, a dependency, or a number that moves. The requester leaves with a test they can run. I also protect a fixed slice of capacity for platform work that has no customer asking for it by name: upgrades, reliability, data checks. If that slice competes with features every cycle, it loses every cycle, and the bill arrives later as incidents.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 8, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/how-software-engineering-leaders-balance-security-and-delivery/" target="_blank" rel="noopener">How Software Engineering Leaders Balance Security and Delivery</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/how-software-engineering-leaders-balance-security-and-delivery/"><p>We rank security work the same way we rank modernization. By exposure first, then external deadlines, then change tax. Exposure means who can reach the thing that is at risk and what they can do with it. A risk that is exposed to the outside world goes first, even if it looks small. A risk buried behind internal controls can wait, even if it looks large. That order is the decision principle. It keeps the team from spending a week on a scary-sounding risk while an exposed one stays open. We also protect a fixed slice of capacity for platform health before feature planning. We call that system rent. Security work that fits inside that slice does not need to fight a feature for a slot. It already has one. When a risk is bigger than the slice, we say so plainly and re-rank it against the features by cost of delay, the same way we rank everything else. For agents, the rule is stricter. A playbook runs without separate approval only when it is bounded, has passed a playbook-specific evaluation set, retries are idempotent, every action is validated before it lands, and an audit log is kept. Anything outside a playbook needs human sign-off. I wrote about the same idea for eSecurity Planet, that an agent is an API client and should be defended like one. An agent that can act is an exposed surface, so it gets ranked by exposure first, like everything else.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 8, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/how-analytics-teams-preserve-critical-business-knowledge/" target="_blank" rel="noopener">How Analytics Teams Preserve Critical Business Knowledge</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/how-analytics-teams-preserve-critical-business-knowledge/"><p>We treat onboarding as a documentation problem first. When someone new joins, the first question is whether the knowledge they need is written down anywhere. If it is only in one person&#x27;s head, we have a single point of failure. The most valuable practice we have is pairing the expert with someone else on real work, while the documentation gets written from what actually happens. Our migration work is a good example. We moved insight families one at a time, AIP, P2P, NABS, BSI, ACI, ACV, NTB, and Repeat Purchasers, and each family had a named owner. Each family got validation checks at ingestion and lineage from the source record to the entity ID. That meant the knowledge about a family lived in the checks and the lineage. When that person moved on, the next owner could see what a record was supposed to look like and where it came from. We also keep golden datasets with auditable lineage, and retention is decided by actual use, written down with an owner. Knowledge with no owner and no written home leaves with the person who holds it.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 8, 2026</p>
+            <h3 class="slide-title"><a href="https://ciogrid.com/qa/how-it-leaders-keep-critical-business-processes-running-during-disruption/" target="_blank" rel="noopener">How IT Leaders Keep Critical Business Processes Running During Disruption</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ciogrid.com/qa/how-it-leaders-keep-critical-business-processes-running-during-disruption/"><p>I identify the processes that may fail by looking for the ones with no owner, no checks, and no lineage. A process that nobody owns, that nobody validates at ingestion, and that nobody can trace back to a source record will fail first, and it will fail silently. The early planning practice that changed this for us was writing validation into ingestion as declarative checks, with a named owner for each insight family. When a record is bad, the check catches it at the door. The metric that matters is detection latency, how fast a bad record is caught. The failure modes we watch are schema drift, skew, and late-arriving data. The second part is ranking by exposure. We rank modernization by exposure, then external deadlines, then change tax. A process that is exposed to outside data and outside users gets hardened first. A process that only runs inside our own controls can wait. That ranking is what keeps essential work moving. Essential work is the work whose failure would be felt first, so it is the work we validate first. When something does break, we fall back on the same three things we state in an incident. The impact, the workaround, and the next update time. A team that knows the workaround in advance does not stop work while it waits for a fix. It keeps the essential work moving on the workaround, and the fix follows.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/interviewfocus.png" alt="" width="172" height="22" loading="lazy" decoding="async"></span><p class="pub-name">Interview Focus</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://interviewfocus.com/8-questions-high-school-grads-should-ask-interviewers-and-why-asking-questions-matters/" target="_blank" rel="noopener">8 Questions High School Grads Should Ask Interviewers—and Why Asking Questions Matters</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://interviewfocus.com/8-questions-high-school-grads-should-ask-interviewers-and-why-asking-questions-matters/"><p>The question I would give a young candidate is this: what does the team do when something goes wrong? Ask it with one real example in mind, and listen for whether the answer is a process or a person. A team that can describe what happens when a number cannot be trusted, or when a deadline slips, is a team that has thought about its work. A team that answers with a slogan has not. That question shows maturity because it asks about the work itself. Most candidates ask about perks, hours, or promotion timelines. Those are fair questions, but they tell the interviewer nothing about how the candidate thinks. A question about failure tells the interviewer the candidate has already imagined doing the job and wants to know how the team handles the hard part. It also tells the candidate something real: whether the team is honest about its problems. Asking questions matters because an interview is the only time a candidate gets to test the team before joining it. I learned this from my own interviews: the answers I remember are the ones that told me how a team actually works. A candidate who asks one good question about the work learns more than a candidate who asks five questions about the perks. And the interviewer notices, because almost nobody asks it.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/ctosync.svg" alt="" width="68" height="34" loading="lazy" decoding="async"></span><p class="pub-name">CTO Sync</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://ctosync.com/qa/how-software-teams-turn-customer-feedback-into-better-decisions/" target="_blank" rel="noopener">How Software Teams Turn Customer Feedback Into Better Decisions</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ctosync.com/qa/how-software-teams-turn-customer-feedback-into-better-decisions/"><p>First I track the feedback back to the record behind it, just like I&#x27;d track a bad number. Our discovery and account-mapping work resolves records to Salesforce and entity IDs, so I can ask whether the complaint maps to one account and one record, or to the same entity ID showing up again and again. One report is a request. The same failure mode across accounts is a product issue. Repetition with the same signature is the pattern that has changed our decisions the most. If we see the same validation failure, the same late-arriving data or the same skew across multiple insight families, it&#x27;s a pipeline gap, not a customer preference. That&#x27;s how the incremental refresh work got started. The same class of problem kept popping up family after family, so instead of patching each one, we migrated the families one at a time, each with a named owner and validation checks at ingestion. We removed 4,290 lines of legacy pipeline code in October. Also, I ask the cost of delay. In our monthly roadmap review, each item restates its case in three lines - who it serves, what changes for them, what it costs to delay - and we rank by cost of delay. A single request that is cheap to delay waits. A pattern that continues to cost advertisers time, or to produce numbers they cannot trust, does not wait, because the cost of delay is the same failure happening again next week.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo darkplate" src="assets/logos/ciogrid.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">CIO Grid</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://ciogrid.com/qa/how-technology-leaders-keep-teams-aligned-through-change/" target="_blank" rel="noopener">How Technology Leaders Keep Teams Aligned Through Change</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://ciogrid.com/qa/how-technology-leaders-keep-teams-aligned-through-change/"><p>When conditions change fast, alignment comes from a decision rule everyone can see. In our monthly roadmap review, every item restates its case in three lines: who it serves, what changes for them, and what it costs to delay. We rank by cost of delay. When a new condition arrives, any team can re-rank its own work against the same rule and move. That is what keeps decisions from stalling. The leadership habit that made this work is writing the decision down with its owner and its next update time. Every item in the review has an owner, and every decision gets a next update time. A decision with no owner and no next update gets revisited again and again. When I communicate a change, I state the impact, the workaround, and the next update time, the same three things I state in an incident. People stay informed because the next update has a time attached to it, and they can move fast because the ranking tells them what matters now.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/techmagazine.png" alt="" width="134" height="28" loading="lazy" decoding="async"></span><p class="pub-name">Tech Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://techmagazine.io/qa/how-software-teams-build-skills-without-losing-delivery-momentum/" target="_blank" rel="noopener">How Software Teams Build Skills Without Losing Delivery Momentum</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://techmagazine.io/qa/how-software-teams-build-skills-without-losing-delivery-momentum/"><p>The practice that has worked for us is pairing the expert with the learner on real work, not on a side project. We treat onboarding as a documentation problem first. The knowledge has to be written down, with an owner, before a new person touches a system. The expert and the learner then work together on the actual ticket. The learner develops the skill in the context that it will be used in real life and the team doesn&#x27;t spend a sprint on a training course. The room for it comes from the same place our platform health comes from: a fixed slice of capacity we protect before feature planning even starts. We call it system rent. It is not spare time; it is the slice that keeps the system, and the people who run it, from being spent entirely on the next feature. You don&#x27;t have to argue for pairing during deadline week because that slice is already protected. That pairing is also how critical knowledge spreads instead of sitting with one person. As we migrated our insight families one at a time for the incremental refresh work, each family had a named owner and the owner paired with someone else on the migration. The work still shipped — we removed 4,290 lines of legacy pipeline code in October — and by the end of it, the knowledge of how each family worked was no longer held by one person.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://informaticsmagazine.com/qa/how-data-teams-validate-artificial-intelligence-insights/" target="_blank" rel="noopener">How Data Teams Validate Artificial Intelligence Insights</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://informaticsmagazine.com/qa/how-data-teams-validate-artificial-intelligence-insights/"><p>Plausible is the dangerous part. An analysis that looks wrong gets questioned; an analysis that looks right gets used. So my rule is that nothing generated by AI informs a business decision until I can trace it back to the record it came from. I check the lineage first: from the source record to the entity ID, through golden datasets we keep with auditable lineage. If I cannot follow that chain, then the analysis is a draft, not input to a decision. The habit that has caught the most misleading results is validation at ingestion, written as declarative checks. We monitor for schema drift, skew, and late-arriving data, and the metric we care about is detection latency, or how quickly a bad record is caught. A bad record caught at ingestion is a failed check. The same record caught after an agent acted on it is an incident. I also publish numbers the way they are: conversions are part observed and part estimated, with delayed postbacks, so they go out as estimates, with their provenance attached, never as exact figures. The same discipline applies on the agent side. Our audience strategy agent runs 24 governed playbooks in production and a playbook runs without separate approval only when it is bounded, has passed a playbook-specific evaluation set, retries are idempotent, every action is validated before it lands and an audit log is kept. Anything outside that needs a human. I wrote about idempotency and evaluation gates for agent tool calls for Foojay, and the point carries over to analysis: the check has to happen before the output is used, not after someone notices it was wrong.</p></blockquote>
+          </details>
+        </figure>
+        <figure class="slide">
+          <figcaption>
+            <div class="pub-head"><span class="pub-mark"></span><p class="pub-name">Dice</p><span class="pub-kind">Expert quote</span></div>
+            <p class="meta pub-date">December 7, 2026</p>
+            <h3 class="slide-title"><a href="https://www.dice.com/career-advice/your-on-call-schedule-looks-fair.-is-the-workload" target="_blank" rel="noopener">Your On-Call Schedule Looks Fair. Is the Workload?</a></h3>
+          </figcaption>
+          <details class="slide-quote">
+            <summary><span class="sq-closed">Read my quote</span><span class="sq-open">Hide quote</span></summary>
+            <blockquote cite="https://www.dice.com/career-advice/your-on-call-schedule-looks-fair.-is-the-workload"><p>When we first counted, a small share of the team was taking most of the night pages, because escalations kept landing on the same few people regardless of who held the secondary slot. We track pages per person across each rotation, secondary duty included, and rebalance when the counts drift.</p></blockquote>
+          </details>
+        </figure>
         <figure class="slide">
           <figcaption>
             <div class="pub-head"><span class="pub-mark"><img class="pub-logo" src="assets/logos/informatics.svg" alt="" width="131" height="30" loading="lazy" decoding="async"></span><p class="pub-name">Informatics Magazine</p><span class="pub-kind">Expert quote</span></div>
@@ -1682,7 +1972,7 @@
            quiet. Hidden without JavaScript, when every slide shows. -->
       <div class="carousel-controls">
         <button type="button" class="carousel-btn carousel-play" id="quotePlay" aria-label="Pause the quotes"><svg class="icon-pause" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.5v9M10.5 3.5v9"/></svg><svg class="icon-play" viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 3.6v8.8L12.3 8z"/></svg></button>
-        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">79</span></p>
+        <p class="carousel-count" aria-live="off" aria-atomic="true"><span class="sr-only">Quote </span><span class="cc-now">1</span><span aria-hidden="true"> / </span><span class="sr-only"> of </span><span class="cc-total">104</span></p>
         <span class="carousel-meter" aria-hidden="true"><span class="carousel-meter-fill"></span></span>
         <div class="carousel-arrows">
           <button type="button" class="carousel-btn" id="quotePrev" aria-label="Previous quote"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg></button>

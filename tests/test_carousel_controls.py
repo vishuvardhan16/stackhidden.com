@@ -25,8 +25,8 @@ from helpers import BrowserTestCase, chromium_launch_kwargs, page_url
 
 CAROUSELS = [
     # id, prev, next, slide count, item name
-    ("quoteCarousel", "quotePrev", "quoteNext", 79, "Quote"),
-    ("writingCarousel", "writingPrev", "writingNext", 8, "Article"),
+    ("quoteCarousel", "quotePrev", "quoteNext", 104, "Quote"),
+    ("writingCarousel", "writingPrev", "writingNext", 9, "Article"),
 ]
 
 # Slides that show any part of themselves inside the stage right now.

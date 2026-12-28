@@ -26,21 +26,22 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
    | Foojay | `foojay` | Published Writing |
    | CRM Magazine | `crmmagazine` | Published Writing |
    | DevOps.com | `devops` | Published Writing |
+   | StickyMinds | `stickyminds` | Published Writing |
    | Platform Engineering | `platformengineering` | Published Writing |
    | Marketplace Risk | `marketplacerisk` | Conference Talks |
    | NICE-TEAS ASIA | `niceteas` | Conference Talks |
    | Label Your Data | `labelyourdata` | Featured In (three slides) |
-   | Informatics Magazine | `informatics` | Featured In (twelve slides) |
-   | CTO Sync | `ctosync` | Featured In (eleven slides) |
-   | Tech Magazine | `techmagazine` | Featured In (ten slides) |
-   | CIO Grid | `ciogrid` | Featured In (eleven slides) |
+   | Informatics Magazine | `informatics` | Featured In (seventeen slides) |
+   | CTO Sync | `ctosync` | Featured In (sixteen slides) |
+   | Tech Magazine | `techmagazine` | Featured In (fifteen slides) |
+   | CIO Grid | `ciogrid` | Featured In (sixteen slides) |
    | AZ Big Media | `azbigmedia` | Featured In |
    | PRAPI | `prapi` | Featured In |
-   | Interview Focus | `interviewfocus` | Featured In (two slides) |
-   | Block Telegraph | `blocktelegraph` | Featured In (seven slides) |
+   | Interview Focus | `interviewfocus` | Featured In (three slides) |
+   | Block Telegraph | `blocktelegraph` | Featured In (eight slides) |
    | Transit Tomorrow | `transittomorrow` | Featured In (five slides) |
    | Grit Daily | `gritdaily` | Featured In |
-   | Smartech Daily | `smartechdaily` | Featured In (four slides) |
+   | Smartech Daily | `smartechdaily` | Featured In (six slides) |
    | Customer Relations | `customerrelations` | Featured In (three slides) |
    | Semiconductor Magazine | `semiconductormagazine` | Featured In |
    | InformationWeek | `informationweek` | Featured In |
@@ -65,7 +66,7 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 ## How logos are sized
 
 - **One logo box per section.** Published Writing reserves 36px, Featured In 40px, Conference Talks 52px (`--logo-box` in `style.css`). Every masthead in a section is that tall, so the dates and titles of cards side by side line up whatever logo each card carries.
-- **Each logo its own height inside the box (`--h`), for equal visual weight.** A long, heavy wordmark is drawn shorter than a compact mark: roughly the equal-area rule, height in proportion to 1 over the square root of the aspect ratio, then checked by eye in both themes. Today: TDWI 30px, AI Loves Data 20px (19px for the dark file), ExchangeWire 21px, eSecurity Planet 27px, Foojay 33px (a compact mark), DevOps.com 28px, informatics 30px, CTO Sync 34px (a compact mark), Tech Magazine 28px, Label Your Data 34px, NICE-TEAS 38px, Marketplace Risk 58px light (the file has wide transparent margins, trimmed from layout with negative margins) and 44px dark, CIO Grid 30px, AZ Big Media 27px, PRAPI 36px (a compact mark), Interview Focus 22px, Block Telegraph 31px, Transit Tomorrow 28px, Grit Daily 35px, Smartech Daily 32px, Customer Relations 28px, Semiconductor Magazine 28px, InformationWeek 28px, Freeduhm 34px (a compact mark).
+- **Each logo its own height inside the box (`--h`), for equal visual weight.** A long, heavy wordmark is drawn shorter than a compact mark: roughly the equal-area rule, height in proportion to 1 over the square root of the aspect ratio, then checked by eye in both themes. Today: TDWI 30px, AI Loves Data 20px (19px for the dark file), ExchangeWire 21px, eSecurity Planet 27px, Foojay 33px (a compact mark), DevOps.com 28px, StickyMinds 24px, informatics 30px, CTO Sync 34px (a compact mark), Tech Magazine 28px, Label Your Data 34px, NICE-TEAS 38px, Marketplace Risk 58px light (the file has wide transparent margins, trimmed from layout with negative margins) and 44px dark, CIO Grid 30px, AZ Big Media 27px, PRAPI 36px (a compact mark), Interview Focus 22px, Block Telegraph 31px, Transit Tomorrow 28px, Grit Daily 35px, Smartech Daily 32px, Customer Relations 28px, Semiconductor Magazine 28px, InformationWeek 28px, Freeduhm 34px (a compact mark).
 - **Logos are only scaled.** No colour, crop, or filter is applied to any file. The one exception to the file's own framing is Smartech Daily, below: its transparent margin was trimmed, not its artwork.
 - **Dark mode chips.** A logo drawn for light backgrounds sits on a white chip as tall as the section's logo box, with the logo centred, so every chip in a section matches. Logos that carry their own background (the NICE-TEAS tile, marked `noplate`, and the Label Your Data badge) and files made for dark (`for-dark`) take no chip. **Dark plates:** a logo drawn in white or light colours sits on a dark plate (`class="darkplate"`, slate #0f172a, the full logo-box height) in both themes, because it is invisible on a light page and on the white chip. CIO Grid and Block Telegraph take the dark plate.
 
@@ -93,7 +94,9 @@ A publisher's logo is its trademark. Logos go in as official files the owner dow
 - **InformationWeek**'s file is the official header SVG from informationweek.com, added Dec 7, 2026. It is the navy wordmark with a red accent, drawn for light backgrounds, so in dark mode it sits on the usual white chip. First InformationWeek placement (via Qwoted).
 - **Freeduhm**'s file is the official circle mark from freeduhm.com's uploads (150x150), added Dec 7, 2026, scaled to 102x102, three times its shown height of 34px. It is a mark only, so the name stays beside it in type, and it takes no chip in dark mode. First Freeduhm placement.
 - **COO Insider** shows its name in the site's own type with no logo file: its site header carries no logo image to take an official file from (checked Dec 7, 2026). First COO Insider placement.
+- **Dice, TechBullion, and Best AISO** show their names in the site's own type with no logo file (checked Dec 22, 2026; no clean official header file taken). First Dice, TechBullion, and Best AISO placements, slides #80-#103 batch.
 - **DevOps.com**'s file is the official header PNG from devops.com's uploads (`devops-logo.png`, 363x92 native), added Dec 17, 2026. The artwork is all white, drawn for the site's dark header, so it takes the dark plate (class `darkplate`) in both themes. The file carries transparent canvas either side of the mark (artwork 278x92); the transparent margin was trimmed, then the file was scaled to 254x84 (12 KB), three times its shown height of 28px. No artwork was removed. First DevOps.com byline, published Dec 16, 2026.
+- **StickyMinds**'s file is the official header PNG from stickyminds.com's theme (`themes/stickyminds/logo.png`, 1095x186 native), added Dec 21, 2026. It is drawn for light backgrounds (dark grey and blue wordmark with the blue hexagon mark), so in dark mode it sits on the usual white chip. The file was scaled to 424x72, three times its shown height of 24px, palette-quantised and embedded in `stickyminds.svg` so the text snapshot push could carry it without a separate binary upload (Dec 28, 2026); the artwork is otherwise unchanged. First StickyMinds byline, published Dec 21, 2026.
 
 ## Removing one
 
